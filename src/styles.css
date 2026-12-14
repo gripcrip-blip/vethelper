@@ -16,3 +16,4 @@
 }
 /* A tap should activate the control without triggering double-tap zoom. */
 button, a, input, select, summary { touch-action: manipulation; }
+.field-hint{padding:12px 14px;border-radius:10px;background:#edf4ef;color:#466751;font-size:13px;line-height:1.55;margin-bottom:16px}.vaccination-advice{margin:14px 0;padding:14px;border:1px solid #dfe8df;border-radius:12px;background:#f8faf6}.vaccination-advice>b{font-size:13px}.vaccine-tip{padding:9px 0;border-bottom:1px solid #e8eee7;font-size:12px;line-height:1.5}.vaccine-tip p{margin:0 0 5px}.vaccine-tip a{font-size:11px;color:#39725b}.vaccine-tip.warning{background:#fff0df;border-radius:8px;padding:10px;margin:9px 0;color:#7e4f20}.vaccination-advice details>summary{cursor:pointer;font-size:12px;color:#4f6c57;margin-top:10px}.article-tips{margin:10px 0;padding-left:17px;font-size:12px;color:#53675a;line-height:1.6}.article-tips li{margin:7px 0}.input-step input[type=date]{min-width:0;max-width:100%;min-height:44px}

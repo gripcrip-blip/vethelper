@@ -1,53 +1,469 @@
 [
-  { "id": "general", "name": "Общее", "color": "sage", "articles": [
-    { "title": "Подготовка к исследованиям", "summary": "Памятка по подготовке к сдаче анализов и исследованиям.", "href": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam", "tags": ["анализы", "подготовка", "исследование"] },
-    { "title": "Общие особенности записи", "summary": "Правила уточнения пациента и оформления записи.", "href": "https://notes.duocor.ru/books/obshhee/page/obshhie-osobennosti-zapisi", "tags": ["запись", "пациент"] },
-    { "title": "Опоздания клиентов", "summary": "Порядок действий при опоздании на приём или исследование.", "href": "https://notes.duocor.ru/books/obshhee/page/opozdaniia-klientov", "tags": ["опоздание", "запись"] },
-    { "title": "Инфекции", "summary": "Порядок приёма и записи пациентов с подтверждёнными инфекциями.", "href": "https://notes.duocor.ru/books/obshhee/page/infekcii", "tags": ["инфекция", "заразность"] },
-    { "title": "Укусил клещ", "summary": "Памятка для обращений после обнаружения клеща.", "href": "https://notes.duocor.ru/books/obshhee/page/ukusil-kleshh", "tags": ["клещ", "укус"] },
-    { "title": "Лист ожидания", "summary": "Как фиксировать запрос на свободное окно к специалисту.", "href": "https://notes.duocor.ru/books/obshhee/page/list-ozidaniia", "tags": ["лист ожидания", "специалист"] },
-    { "title": "Работа с рецептами", "summary": "Информация о получении и оформлении рецептов.", "href": "https://notes.duocor.ru/books/obshhee/page/rabota-s-receptami", "tags": ["рецепт", "препарат"] }
-  ]},
-  { "id": "orit", "name": "ОРИТ", "color": "coral", "articles": [
-    { "title": "ТРИАЖ", "summary": "Сценарий первичной оценки срочности и экстренных обращений.", "href": "https://notes.duocor.ru/books/orit/page/triaz", "tags": ["экстренно", "срочность", "травма"] },
-    { "title": "Экстренные ситуации", "summary": "Внутренний протокол действий при экстренном обращении.", "href": "https://notes.duocor.ru/books/orit/page/ekstrennye-situacii", "tags": ["экстренно", "протокол"] },
-    { "title": "ОРИТ", "summary": "Информация об отделении интенсивной терапии.", "href": "https://notes.duocor.ru/books/orit/page/orit", "tags": ["реанимация", "стационар"] },
-    { "title": "Приёмное отделение", "summary": "Часы работы и порядок обращения в приёмное отделение.", "href": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie", "tags": ["приёмное отделение", "ОРИТ"] },
-    { "title": "Симптомы", "summary": "Справочник симптомов из внутренней базы клиники.", "href": "https://notes.duocor.ru/books/orit/page/simptomy", "tags": ["симптомы", "вздутие"] },
-    { "title": "Служба заботы", "summary": "Роль координатора смены при работе с пациентами ОРИТ.", "href": "https://notes.duocor.ru/books/orit/page/sluzba-zaboty", "tags": ["координатор", "ОРИТ"] }
-  ]},
-  { "id": "therapy", "name": "Терапия", "color": "blue", "articles": [
-    { "title": "Терапия", "summary": "Информация о терапевтическом приёме и работе направления.", "href": "https://notes.duocor.ru/books/terapiia/page/terapiia", "tags": ["терапевт", "приём"] },
-    { "title": "Вакцинация", "summary": "Памятка по записи на вакцинацию.", "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia", "tags": ["прививка", "вакцина"] },
-    { "title": "Процедуры", "summary": "Порядок обращения в процедурный кабинет.", "href": "https://notes.duocor.ru/books/terapiia/page/procedury", "tags": ["процедура"] },
-    { "title": "Чипирование", "summary": "Информация об услуге чипирования.", "href": "https://notes.duocor.ru/books/terapiia/page/cipirovanie", "tags": ["чип"] },
-    { "title": "Памятка после вакцинации", "summary": "Рекомендации клиники после вакцинации.", "href": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii", "tags": ["вакцинация", "после прививки"] },
-    { "title": "Эвтаназия и кремация", "summary": "Порядок обработки соответствующих обращений.", "href": "https://notes.duocor.ru/books/terapiia/page/evtanaziia-i-kremaciia", "tags": ["эвтаназия", "кремация"] },
-    { "title": "Справки на выезд", "summary": "Памятка по документам для поездки с животным.", "href": "https://notes.duocor.ru/books/terapiia/page/spravki-na-vyezd", "tags": ["выезд", "справка", "поездка"] },
-    { "title": "Рекомендации по чек-апу", "summary": "Материалы о профилактическом обследовании.", "href": "https://notes.duocor.ru/books/terapiia/page/rekomendacii-po-cek-apu", "tags": ["чек-ап", "обследование"] }
-  ]},
-  { "id": "imaging", "name": "Визуальная диагностика", "color": "purple", "articles": [
-    { "title": "УЗИ общее", "summary": "Информация об УЗИ и особенностях записи.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/uzi-obshhee", "tags": ["узи", "ультразвук"] },
-    { "title": "Рентген", "summary": "Информация о рентгенологических исследованиях и записи.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/rentgen", "tags": ["рентген", "снимок"] },
-    { "title": "КТ", "summary": "Информация о компьютерной томографии.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/kt", "tags": ["кт", "томография"] },
-    { "title": "МРТ", "summary": "Информация о магнитно-резонансной томографии.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/mrt", "tags": ["мрт", "томография"] },
-    { "title": "Врачи визуальной диагностики", "summary": "Список специалистов направления и доступных манипуляций.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/vraci", "tags": ["врач", "специалист"] },
-    { "title": "Особенности записи", "summary": "Условия подготовки и записи на исследования.", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi", "tags": ["запись", "подготовка"] }
-  ]},
-  { "id": "surgery", "name": "Хирургия", "color": "amber", "articles": [
-    { "title": "Врачи-хирурги", "summary": "Состав команды и направления хирургического приёма.", "href": "https://notes.duocor.ru/books/xirurgiia/page/vraci", "tags": ["хирург", "врач"] },
-    { "title": "Кастрация", "summary": "Информация об услуге и порядке записи.", "href": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia", "tags": ["кастрация", "стерилизация"] },
-    { "title": "Кастрация крипторха", "summary": "Материал о консультации и услуге.", "href": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia-kriptorxa", "tags": ["крипторх", "кастрация"] },
-    { "title": "Ортопед", "summary": "Информация о специалистах ортопедического профиля.", "href": "https://notes.duocor.ru/books/xirurgiia/page/ortoped", "tags": ["ортопед", "сустав"] },
-    { "title": "Невролог", "summary": "Информация о специалистах неврологического профиля.", "href": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog", "tags": ["невролог"] },
-    { "title": "Онколог", "summary": "Информация об онкологическом направлении.", "href": "https://notes.duocor.ru/books/xirurgiia/page/onkolog", "tags": ["онколог"] },
-    { "title": "Перед анестезией", "summary": "Утверждённая памятка о препаратах и голодной диете перед анестезией.", "href": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei", "tags": ["анестезия", "подготовка"] }
-  ]},
-  { "id": "telephony", "name": "Телефония", "color": "slate", "articles": [
-    { "title": "Структура звонка", "summary": "Структура телефонного разговора в контактном центре.", "href": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka", "tags": ["звонок", "разговор"] },
-    { "title": "Подтверждение записи", "summary": "Чек-лист информации, которую нужно подтвердить.", "href": "https://notes.duocor.ru/books/telefoniia/page/podtverzdenie-zapisi", "tags": ["подтверждение", "запись"] },
-    { "title": "Общие данные", "summary": "Рабочие формулировки и общие правила общения.", "href": "https://notes.duocor.ru/books/telefoniia/page/obshhie-dannye", "tags": ["общение", "фразы"] },
-    { "title": "Запрос информации", "summary": "Порядок обработки запросов и соединения с руководителем.", "href": "https://notes.duocor.ru/books/telefoniia/page/zapros-informacii", "tags": ["информация", "запрос"] },
-    { "title": "Информация о пациентах", "summary": "Кому можно передавать сведения о пациенте.", "href": "https://notes.duocor.ru/books/telefoniia/page/informaciia-o-pacientax", "tags": ["владелец", "персональные данные"] }
-  ]}
+  {
+    "id": "general",
+    "name": "Общее",
+    "color": "sage",
+    "articles": [
+      {
+        "title": "Подготовка к исследованиям",
+        "summary": "Памятка по подготовке к сдаче анализов и исследованиям.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam",
+        "tags": [
+          "анализы",
+          "подготовка",
+          "исследование"
+        ]
+      },
+      {
+        "title": "Общие особенности записи",
+        "summary": "Правила уточнения пациента и оформления записи.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/obshhie-osobennosti-zapisi",
+        "tags": [
+          "запись",
+          "пациент"
+        ]
+      },
+      {
+        "title": "Опоздания клиентов",
+        "summary": "Порядок действий при опоздании на приём или исследование.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/opozdaniia-klientov",
+        "tags": [
+          "опоздание",
+          "запись"
+        ]
+      },
+      {
+        "title": "Инфекции",
+        "summary": "Порядок приёма и записи пациентов с подтверждёнными инфекциями.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/infekcii",
+        "tags": [
+          "инфекция",
+          "заразность"
+        ]
+      },
+      {
+        "title": "Укусил клещ",
+        "summary": "Памятка для обращений после обнаружения клеща.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/ukusil-kleshh",
+        "tags": [
+          "клещ",
+          "укус"
+        ]
+      },
+      {
+        "title": "Лист ожидания",
+        "summary": "Как фиксировать запрос на свободное окно к специалисту.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/list-ozidaniia",
+        "tags": [
+          "лист ожидания",
+          "специалист"
+        ]
+      },
+      {
+        "title": "Работа с рецептами",
+        "summary": "Информация о получении и оформлении рецептов.",
+        "href": "https://notes.duocor.ru/books/obshhee/page/rabota-s-receptami",
+        "tags": [
+          "рецепт",
+          "препарат"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orit",
+    "name": "ОРИТ",
+    "color": "coral",
+    "articles": [
+      {
+        "title": "ТРИАЖ",
+        "summary": "Сценарий первичной оценки срочности и экстренных обращений.",
+        "href": "https://notes.duocor.ru/books/orit/page/triaz",
+        "tags": [
+          "экстренно",
+          "срочность",
+          "травма"
+        ]
+      },
+      {
+        "title": "Экстренные ситуации",
+        "summary": "Внутренний протокол действий при экстренном обращении.",
+        "href": "https://notes.duocor.ru/books/orit/page/ekstrennye-situacii",
+        "tags": [
+          "экстренно",
+          "протокол"
+        ]
+      },
+      {
+        "title": "ОРИТ",
+        "summary": "Информация об отделении интенсивной терапии.",
+        "href": "https://notes.duocor.ru/books/orit/page/orit",
+        "tags": [
+          "реанимация",
+          "стационар"
+        ]
+      },
+      {
+        "title": "Приёмное отделение",
+        "summary": "Часы работы и порядок обращения в приёмное отделение.",
+        "href": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie",
+        "tags": [
+          "приёмное отделение",
+          "ОРИТ"
+        ]
+      },
+      {
+        "title": "Симптомы",
+        "summary": "Справочник симптомов из внутренней базы клиники.",
+        "href": "https://notes.duocor.ru/books/orit/page/simptomy",
+        "tags": [
+          "симптомы",
+          "вздутие"
+        ]
+      },
+      {
+        "title": "Служба заботы",
+        "summary": "Роль координатора смены при работе с пациентами ОРИТ.",
+        "href": "https://notes.duocor.ru/books/orit/page/sluzba-zaboty",
+        "tags": [
+          "координатор",
+          "ОРИТ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "therapy",
+    "name": "Терапия",
+    "color": "blue",
+    "articles": [
+      {
+        "title": "Терапия",
+        "summary": "Информация о терапевтическом приёме и работе направления.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/terapiia",
+        "tags": [
+          "терапевт",
+          "приём"
+        ]
+      },
+      {
+        "title": "Вакцинация",
+        "summary": "Памятка по записи на вакцинацию.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia",
+        "tags": [
+          "прививка",
+          "вакцина"
+        ]
+      },
+      {
+        "title": "Процедуры",
+        "summary": "Порядок обращения в процедурный кабинет.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/procedury",
+        "tags": [
+          "процедура"
+        ]
+      },
+      {
+        "title": "Чипирование",
+        "summary": "Информация об услуге чипирования.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/cipirovanie",
+        "tags": [
+          "чип"
+        ]
+      },
+      {
+        "title": "Памятка после вакцинации",
+        "summary": "Рекомендации клиники после вакцинации.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii",
+        "tags": [
+          "вакцинация",
+          "после прививки"
+        ]
+      },
+      {
+        "title": "Эвтаназия и кремация",
+        "summary": "Порядок обработки соответствующих обращений.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/evtanaziia-i-kremaciia",
+        "tags": [
+          "эвтаназия",
+          "кремация"
+        ]
+      },
+      {
+        "title": "Справки на выезд",
+        "summary": "Памятка по документам для поездки с животным.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/spravki-na-vyezd",
+        "tags": [
+          "выезд",
+          "справка",
+          "поездка"
+        ]
+      },
+      {
+        "title": "Рекомендации по чек-апу",
+        "summary": "Материалы о профилактическом обследовании.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/rekomendacii-po-cek-apu",
+        "tags": [
+          "чек-ап",
+          "обследование"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imaging",
+    "name": "Визуальная диагностика",
+    "color": "purple",
+    "articles": [
+      {
+        "title": "УЗИ общее",
+        "summary": "Информация об УЗИ и особенностях записи.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/uzi-obshhee",
+        "tags": [
+          "узи",
+          "ультразвук"
+        ]
+      },
+      {
+        "title": "Рентген",
+        "summary": "Информация о рентгенологических исследованиях и записи.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/rentgen",
+        "tags": [
+          "рентген",
+          "снимок"
+        ]
+      },
+      {
+        "title": "КТ",
+        "summary": "Информация о компьютерной томографии.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/kt",
+        "tags": [
+          "кт",
+          "томография"
+        ]
+      },
+      {
+        "title": "МРТ",
+        "summary": "Информация о магнитно-резонансной томографии.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/mrt",
+        "tags": [
+          "мрт",
+          "томография"
+        ]
+      },
+      {
+        "title": "Врачи визуальной диагностики",
+        "summary": "Список специалистов направления и доступных манипуляций.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/vraci",
+        "tags": [
+          "врач",
+          "специалист"
+        ]
+      },
+      {
+        "title": "Особенности записи",
+        "summary": "Условия подготовки и записи на исследования.",
+        "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi",
+        "tags": [
+          "запись",
+          "подготовка"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "surgery",
+    "name": "Хирургия",
+    "color": "amber",
+    "articles": [
+      {
+        "title": "Врачи-хирурги",
+        "summary": "Состав команды и направления хирургического приёма.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/vraci",
+        "tags": [
+          "хирург",
+          "врач"
+        ]
+      },
+      {
+        "title": "Кастрация",
+        "summary": "Информация об услуге и порядке записи.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia",
+        "tags": [
+          "кастрация",
+          "стерилизация"
+        ]
+      },
+      {
+        "title": "Кастрация крипторха",
+        "summary": "Материал о консультации и услуге.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia-kriptorxa",
+        "tags": [
+          "крипторх",
+          "кастрация"
+        ]
+      },
+      {
+        "title": "Ортопед",
+        "summary": "Информация о специалистах ортопедического профиля.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/ortoped",
+        "tags": [
+          "ортопед",
+          "сустав"
+        ]
+      },
+      {
+        "title": "Невролог",
+        "summary": "Информация о специалистах неврологического профиля.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog",
+        "tags": [
+          "невролог"
+        ]
+      },
+      {
+        "title": "Онколог",
+        "summary": "Информация об онкологическом направлении.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/onkolog",
+        "tags": [
+          "онколог"
+        ]
+      },
+      {
+        "title": "Перед анестезией",
+        "summary": "Утверждённая памятка о препаратах и голодной диете перед анестезией.",
+        "href": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei",
+        "tags": [
+          "анестезия",
+          "подготовка"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "telephony",
+    "name": "Телефония",
+    "color": "slate",
+    "articles": [
+      {
+        "title": "Структура звонка",
+        "summary": "Структура телефонного разговора в контактном центре.",
+        "href": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka",
+        "tags": [
+          "звонок",
+          "разговор"
+        ]
+      },
+      {
+        "title": "Подтверждение записи",
+        "summary": "Чек-лист информации, которую нужно подтвердить.",
+        "href": "https://notes.duocor.ru/books/telefoniia/page/podtverzdenie-zapisi",
+        "tags": [
+          "подтверждение",
+          "запись"
+        ]
+      },
+      {
+        "title": "Общие данные",
+        "summary": "Рабочие формулировки и общие правила общения.",
+        "href": "https://notes.duocor.ru/books/telefoniia/page/obshhie-dannye",
+        "tags": [
+          "общение",
+          "фразы"
+        ]
+      },
+      {
+        "title": "Запрос информации",
+        "summary": "Порядок обработки запросов и соединения с руководителем.",
+        "href": "https://notes.duocor.ru/books/telefoniia/page/zapros-informacii",
+        "tags": [
+          "информация",
+          "запрос"
+        ]
+      },
+      {
+        "title": "Информация о пациентах",
+        "summary": "Кому можно передавать сведения о пациенте.",
+        "href": "https://notes.duocor.ru/books/telefoniia/page/informaciia-o-pacientax",
+        "tags": [
+          "владелец",
+          "персональные данные"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vaccination",
+    "name": "Вакцинация",
+    "color": "sage",
+    "articles": [
+      {
+        "title": "Возраст и схема вакцинации",
+        "summary": "Проверка возраста, компонента бешенства и истории предыдущих прививок.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia",
+        "tags": [
+          "прививка",
+          "возраст",
+          "щенок",
+          "котёнок",
+          "бешенство"
+        ],
+        "tips": [
+          "Общий старт по памятке клиники — с 8 недель. Для иностранной вакцины от бешенства — с 3 календарных месяцев. Проверяйте возраст на дату прививки.",
+          "Схема зависит от препарата: в материале указаны разные возрастные пороги и интервалы. Название и предыдущие даты нужно сверить с паспортом.",
+          "Отсутствие прошлых прививок означает первичную вакцинацию независимо от возраста. Допуск и препарат подтверждает врач."
+        ]
+      },
+      {
+        "title": "Девочка: течка, беременность и кормление",
+        "summary": "Что уточнить при записи самки и когда согласовать дату с врачом.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia",
+        "tags": [
+          "девочка",
+          "самка",
+          "течка",
+          "беременность",
+          "кормление",
+          "вязка"
+        ],
+        "tips": [
+          "Спросите, есть ли течка сейчас, беременность или кормление потомства. По протоколу клиники в этих состояниях вакцинацию не проводят.",
+          "Запишите начало и окончание последней течки. Период ожидания после её окончания в источнике не определён — дату согласовывает врач.",
+          "Уточните планы на вязку. В памятке указан интервал: вакцинация не позже чем за 2 месяца до вязки."
+        ]
+      },
+      {
+        "title": "Подготовка к вакцинации",
+        "summary": "Обработка от гельминтов, недавняя операция, жалобы, реакции и паспорт.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia",
+        "tags": [
+          "подготовка",
+          "гельминты",
+          "операция",
+          "паспорт"
+        ],
+        "tips": [
+          "Если регулярной обработки от гельминтов нет, по протоколу её проводят за 7–14 дней до вакцинации.",
+          "После операции интервал до вакцинации — 2–3 недели по памятке клиники.",
+          "Уточните жалобы, лечение, прежние реакции, даты и названия вакцин. Возьмите ветеринарный паспорт; если его нет, оформят новый."
+        ]
+      },
+      {
+        "title": "Обращение после вакцинации",
+        "summary": "Признаки, при которых нельзя задерживать обращение за помощью.",
+        "href": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii",
+        "tags": [
+          "после прививки",
+          "аллергия",
+          "отёк",
+          "одышка",
+          "рвота"
+        ],
+        "tips": [
+          "Отёк морды, нарушение дыхания и признаки аллергической реакции — немедленное обращение в ближайшую ветеринарную клинику по памятке.",
+          "При многократной рвоте, диарее, чрезмерной вялости или затяжных изменениях поведения памятка требует немедленно обратиться к ветеринарному врачу.",
+          "О прежних реакциях обязательно сообщают врачу перед следующей процедурой. При первой или новой вакцине и после реакций рекомендовано 15–20 минут наблюдения в клинике."
+        ]
+      }
+    ]
+  }
 ]
