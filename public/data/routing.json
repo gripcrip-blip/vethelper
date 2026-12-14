@@ -1,5 +1,855 @@
 {
-  "rules": [],
-  "emergencyRules": [],
-  "notice": "Маршрутизация не активна: в приложении пока нет утверждённых клиникой правил. До их загрузки следуйте внутренним протоколам и подключайте дежурного врача."
+  "rules": [
+    {
+      "id": "vomiting-stable",
+      "when": {
+        "complaint": "vomiting",
+        "answers": {
+          "detail_vomiting_danger": "Нет",
+          "detail_vomiting_blood": "Нет"
+        }
+      },
+      "direction": "Терапевт + УЗИ",
+      "specialist": "Терапевт",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Без отмеченных острых признаков: ближайший очный приём терапевта и УЗИ; при ухудшении — оценка.",
+      "instruction": "Без отмеченных острых признаков: ближайший очный приём терапевта и УЗИ; при ухудшении — оценка.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "diarrhea-stable",
+      "when": {
+        "complaint": "diarrhea",
+        "answers": {
+          "detail_diarrhea_danger": "Нет",
+          "detail_diarrhea_associated": "Нет",
+          "detail_diarrhea_blood": "Нет"
+        }
+      },
+      "direction": "Терапевт + УЗИ",
+      "specialist": "Терапевт",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Стабильная диарея без крови, слабости и сочетания с рвотой: ближайший терапевт + УЗИ.",
+      "instruction": "Стабильная диарея без крови, слабости и сочетания с рвотой: ближайший терапевт + УЗИ.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "urination-stable",
+      "when": {
+        "complaint": "urination",
+        "answers": {
+          "detail_urination_danger": "Нет",
+          "detail_urination_difficulty": "Нет",
+          "detail_urination_canUrinate": "Да"
+        }
+      },
+      "direction": "Терапевт / уролог + УЗИ",
+      "specialist": "Терапевт / уролог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "При сохранённом мочеиспускании без острых признаков — ближайший приём + УЗИ.",
+      "instruction": "При сохранённом мочеиспускании без острых признаков — ближайший приём + УЗИ.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "cough-cat",
+      "when": {
+        "complaint": "cough",
+        "answers": {
+          "detail_cough_danger": "Нет",
+          "detail_cough_breathingDanger": "Нет"
+        },
+        "species": "Кошка"
+      },
+      "direction": "Пульмонолог / терапевт",
+      "specialist": "Пульмонолог / терапевт",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Кошек с кашлем прежде всего записывают к пульмонологу / терапевту; обязательно с питомцем.",
+      "instruction": "Кошек с кашлем прежде всего записывают к пульмонологу / терапевту; обязательно с питомцем.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "cough-stable",
+      "when": {
+        "complaint": "cough",
+        "answers": {
+          "detail_cough_danger": "Нет",
+          "detail_cough_breathingDanger": "Нет"
+        }
+      },
+      "direction": "Терапевт",
+      "specialist": "Терапевт",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Кашель без дыхательной недостаточности и слабости: ближайший очный терапевт.",
+      "instruction": "Кашель без дыхательной недостаточности и слабости: ближайший очный терапевт.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "skin-single",
+      "when": {
+        "complaint": "skin",
+        "answers": {
+          "detail_skin_danger": "Нет",
+          "detail_skin_lesions": "Одна шишка / образование"
+        }
+      },
+      "direction": "Онколог",
+      "specialist": "Онколог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Одиночное образование — онколог.",
+      "instruction": "Одиночное образование — онколог.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
+    },
+    {
+      "id": "skin-many",
+      "when": {
+        "complaint": "skin",
+        "answers": {
+          "detail_skin_danger": "Нет",
+          "detail_skin_lesions": "Несколько кучно / россыпью"
+        }
+      },
+      "direction": "Дерматолог",
+      "specialist": "Дерматолог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Несколько кучно расположенных образований — дерматолог.",
+      "instruction": "Несколько кучно расположенных образований — дерматолог.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
+    },
+    {
+      "id": "anesth-consult",
+      "when": {
+        "complaint": "anesthesia",
+        "answers": {
+          "detail_anesthesia_reason": "Телефонная консультация анестезиолога"
+        }
+      },
+      "direction": "Телефонная консультация анестезиолога",
+      "specialist": "Дежурный / выбранный анестезиолог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Проверить исследования, оформить вид приёма, оплату и сообщить анестезиологам после оплаты и прикрепления документов.",
+      "instruction": "Проверить исследования, оформить вид приёма, оплату и сообщить анестезиологам после оплаты и прикрепления документов.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/konsultaciia-anesteziologa"
+    },
+    {
+      "id": "anesth-prep",
+      "when": {
+        "complaint": "anesthesia",
+        "answers": {
+          "detail_anesthesia_reason": [
+            "Подготовка к процедуре",
+            "Лекарства перед наркозом"
+          ]
+        }
+      },
+      "direction": "Подготовка по памятке анестезии",
+      "specialist": "Анестезиолог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Озвучить режим по возрасту и породе и памятку по препаратам. Для средств вне списка — телефонная консультация по регламенту.",
+      "instruction": "Озвучить режим по возрасту и породе и памятку по препаратам. Для средств вне списка — телефонная консультация по регламенту.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
+    },
+    {
+      "id": "postop-inspect",
+      "when": {
+        "complaint": "postop",
+        "answers": {
+          "detail_postop_condition": "Только вопрос по шву / снятию швов",
+          "detail_postop_type": "Осмотреть шов с жалобами"
+        }
+      },
+      "direction": "Послеоперационный осмотр, 30 минут",
+      "specialist": "Дежурный / оперировавший хирург",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Фото шва на почту; показать хирургу. Если нужно смотреть или владельцы сильно переживают — послеоперационный осмотр. Один осмотр в течение 2 недель бесплатен.",
+      "instruction": "Фото шва на почту; показать хирургу. Если нужно смотреть или владельцы сильно переживают — послеоперационный осмотр. Один осмотр в течение 2 недель бесплатен.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "postop-control",
+      "when": {
+        "complaint": "postop",
+        "answers": {
+          "detail_postop_instructions": "Контрольный осмотр и снятие швов"
+        }
+      },
+      "direction": "Повторный приём хирурга",
+      "specialist": "Оперировавший хирург",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "В карте назначен контрольный осмотр со снятием швов — повторный приём.",
+      "instruction": "В карте назначен контрольный осмотр со снятием швов — повторный приём.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "postop-sedation",
+      "when": {
+        "complaint": "postop",
+        "answers": {
+          "detail_postop_type": "Снять швы после БЦС / уретростомы"
+        }
+      },
+      "direction": "Снятие швов под седацией",
+      "specialist": "Хирург / анестезиолог",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Питомец приходит голодным; использовать позицию «снятие швов под седацией».",
+      "instruction": "Питомец приходит голодным; использовать позицию «снятие швов под седацией».",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "postop-simple",
+      "when": {
+        "complaint": "postop",
+        "answers": {
+          "detail_postop_condition": "Только вопрос по шву / снятию швов",
+          "detail_postop_type": "Снять обычные швы без жалоб",
+          "detail_postop_instructions": "Снятие швов в процедурном"
+        }
+      },
+      "direction": "Процедурный кабинет",
+      "specialist": "Процедурный врач",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Нет жалоб и в карте указано снятие в процедурном.",
+      "instruction": "Нет жалоб и в карте указано снятие в процедурном.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "castration-crypt",
+      "when": {
+        "complaint": "castration",
+        "answers": {
+          "detail_castration_sex": "Мальчик",
+          "detail_castration_cryptorchid": "Да"
+        }
+      },
+      "direction": "Приём хирурга перед кастрацией крипторха",
+      "specialist": "Хирург",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "С 8 месяцев, через осмотр хирурга; окно УЗИ по локализации семенника.",
+      "instruction": "С 8 месяцев, через осмотр хирурга; окно УЗИ по локализации семенника.",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia-kriptorxa"
+    },
+    {
+      "id": "imaging-КТ",
+      "when": {
+        "complaint": "diagnostics",
+        "answers": {
+          "detail_diagnostics_kind": "КТ",
+          "detail_diagnostics_referral": "Да"
+        }
+      },
+      "direction": "КТ: запись по направлению",
+      "specialist": "Врач визуальной диагностики",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Сверить точную зону, исследования, анестезию и время по соответствующей памятке.",
+      "instruction": "Сверить точную зону, исследования, анестезию и время по соответствующей памятке.",
+      "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/kt"
+    },
+    {
+      "id": "imaging-МРТ",
+      "when": {
+        "complaint": "diagnostics",
+        "answers": {
+          "detail_diagnostics_kind": "МРТ",
+          "detail_diagnostics_referral": "Да"
+        }
+      },
+      "direction": "МРТ: запись по направлению",
+      "specialist": "Врач визуальной диагностики",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Сверить точную зону, исследования, анестезию и время по соответствующей памятке.",
+      "instruction": "Сверить точную зону, исследования, анестезию и время по соответствующей памятке.",
+      "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/mrt"
+    },
+    {
+      "id": "xray-limb",
+      "when": {
+        "complaint": "diagnostics",
+        "answers": {
+          "detail_diagnostics_kind": "Рентген конечности / перелом"
+        }
+      },
+      "direction": "Приём хирурга / ортопеда",
+      "specialist": "Хирург / ортопед",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Рентген выполняется на приёме; отдельное окно визуального диагноста не требуется.",
+      "instruction": "Рентген выполняется на приёме; отдельное окно визуального диагноста не требуется.",
+      "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/rentgen"
+    },
+    {
+      "id": "xray-body",
+      "when": {
+        "complaint": "diagnostics",
+        "answers": {
+          "detail_diagnostics_kind": "Рентген грудной / брюшной полости",
+          "detail_diagnostics_referral": "Да"
+        }
+      },
+      "direction": "Рентген по направлению",
+      "specialist": "Врач визуальной диагностики",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Предупредить о двух владельцах для фиксации.",
+      "instruction": "Предупредить о двух владельцах для фиксации.",
+      "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/rentgen"
+    },
+    {
+      "id": "procedures-drip",
+      "when": {
+        "complaint": "procedures",
+        "answers": {
+          "detail_procedures_kind": "Капельница",
+          "detail_procedures_prescription": "Нашей клиники"
+        }
+      },
+      "direction": "Палата пробуждения",
+      "specialist": "По назначению нашего врача",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Не процедурный кабинет. Палата Л10 11:00–22:00, назначения должны быть актуальными; владельцы не присутствуют.",
+      "instruction": "Не процедурный кабинет. Палата Л10 11:00–22:00, назначения должны быть актуальными; владельцы не присутствуют.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/osobennosti-zapisi"
+    },
+    {
+      "id": "procedures-external-drip",
+      "when": {
+        "complaint": "procedures",
+        "answers": {
+          "detail_procedures_kind": "Капельница",
+          "detail_procedures_prescription": "Сторонней клиники"
+        }
+      },
+      "direction": "Сначала приём нашего врача",
+      "specialist": "Терапевт",
+      "visitType": "По карте / причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "reason": "Капельницы по сторонним назначениям — через приём нашего врача.",
+      "instruction": "Капельницы по сторонним назначениям — через приём нашего врача.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
+    },
+    {
+      "id": "skin-itch",
+      "when": {
+        "complaint": "skin",
+        "answers": {
+          "detail_skin_danger": "Нет",
+          "detail_skin_lesions": "Нет / только зуд"
+        }
+      },
+      "direction": "Дерматолог",
+      "specialist": "Дерматолог",
+      "reason": "Кожный зуд без опасных признаков — дерматологический приём.",
+      "instruction": "Кожный зуд без опасных признаков — дерматологический приём.",
+      "visitType": "По истории и причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/dermatolog"
+    },
+    {
+      "id": "eye-stable",
+      "when": {
+        "complaint": "eyesEars",
+        "answers": {
+          "detail_eyesEars_danger": "Нет",
+          "detail_eyesEars_area": "Глаза"
+        }
+      },
+      "direction": "Офтальмолог",
+      "specialist": "Офтальмолог",
+      "reason": "Зафиксировать возраст и породу; офтальмологический приём.",
+      "instruction": "Зафиксировать возраст и породу; офтальмологический приём.",
+      "visitType": "По истории и причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
+    },
+    {
+      "id": "ear-stable",
+      "when": {
+        "complaint": "eyesEars",
+        "answers": {
+          "detail_eyesEars_danger": "Нет",
+          "detail_eyesEars_area": "Уши"
+        }
+      },
+      "direction": "Дерматолог",
+      "specialist": "Дерматолог",
+      "reason": "Отит, выделения и запах из ушей относятся к дерматологическому профилю.",
+      "instruction": "Отит, выделения и запах из ушей относятся к дерматологическому профилю.",
+      "visitType": "По истории и причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/dermatolog"
+    },
+    {
+      "id": "behavior-neuro",
+      "when": {
+        "complaint": "behavior",
+        "answers": {
+          "detail_behavior_danger": "Нет",
+          "detail_behavior_neurological": "Да"
+        }
+      },
+      "direction": "Невролог",
+      "specialist": "Невролог",
+      "reason": "Нарушения координации, дезориентация и непроизвольные движения — неврологический профиль. При острых признаках — ТРИАЖ.",
+      "instruction": "Нарушения координации, дезориентация и непроизвольные движения — неврологический профиль. При острых признаках — ТРИАЖ.",
+      "visitType": "По истории и причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
+    },
+    {
+      "id": "behavior-stable",
+      "when": {
+        "complaint": "behavior",
+        "answers": {
+          "detail_behavior_danger": "Нет",
+          "detail_behavior_neurological": "Нет"
+        }
+      },
+      "direction": "Врач поведенческой медицины",
+      "specialist": "Дашичева Ольга Викторовна",
+      "reason": "Очный первичный 90 минут; по возможности анкета и видео; пациент на приёме обязателен.",
+      "instruction": "Очный первичный 90 минут; по возможности анкета и видео; пациент на приёме обязателен.",
+      "visitType": "По истории и причине обращения",
+      "urgency": "Ближайшее подходящее время",
+      "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/vrac-povedenceskoi-mediciny"
+    }
+  ],
+  "emergencyRules": [
+    {
+      "id": "triage-now",
+      "when": {
+        "answers": {
+          "triage": [
+            "Тяжело дышит / кошка дышит с открытым ртом",
+            "Автотравма / падение из окна / застрял в окне",
+            "Кровотечение / потеря сознания / паралич",
+            "Судороги сейчас / более 5 минут / без восстановления между приступами / более 3 за час"
+          ]
+        }
+      },
+      "direction": "Экстренная оценка / ОРИТ",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Владелец сообщил экстренный признак из ТРИАЖ.",
+      "instruction": "Не задерживать обращение анкетой. При тяжёлом дыхании согласовать с ОРИТ филиал с доступной ИВЛ. Передать суть проблемы, время прибытия, вид и примерный вес.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "triage-postop",
+      "when": {
+        "answers": {
+          "triage": "Ухудшение после наркоза / операции / выписки"
+        }
+      },
+      "direction": "ОРИТ: ухудшение после вмешательства",
+      "specialist": "Дежурный врач ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "В ТРИАЖ дан отдельный порядок для ухудшения после наркоза / операции / выписки.",
+      "instruction": "Для нашего пациента обязательно связаться с ОРИТ, даже если приём закрыт. При выраженном ухудшении направлять на оценку.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-appetite",
+      "when": {
+        "complaint": "appetite",
+        "answers": {
+          "detail_appetite_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-vomiting",
+      "when": {
+        "complaint": "vomiting",
+        "answers": {
+          "detail_vomiting_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-diarrhea",
+      "when": {
+        "complaint": "diarrhea",
+        "answers": {
+          "detail_diarrhea_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-urination",
+      "when": {
+        "complaint": "urination",
+        "answers": {
+          "detail_urination_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-cough",
+      "when": {
+        "complaint": "cough",
+        "answers": {
+          "detail_cough_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-lethargy",
+      "when": {
+        "complaint": "lethargy",
+        "answers": {
+          "detail_lethargy_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-fever",
+      "when": {
+        "complaint": "fever",
+        "answers": {
+          "detail_fever_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-trauma",
+      "when": {
+        "complaint": "trauma",
+        "answers": {
+          "detail_trauma_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-skin",
+      "when": {
+        "complaint": "skin",
+        "answers": {
+          "detail_skin_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-eyesEars",
+      "when": {
+        "complaint": "eyesEars",
+        "answers": {
+          "detail_eyesEars_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-behavior",
+      "when": {
+        "complaint": "behavior",
+        "answers": {
+          "detail_behavior_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "danger-other",
+      "when": {
+        "complaint": "other",
+        "answers": {
+          "detail_other_danger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Отмечены опасные признаки из ТРИАЖ.",
+      "instruction": "Пригласить на экстренную оценку; тяжёлое дыхание согласовать с ОРИТ с учётом доступности ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "breathing",
+      "when": {
+        "complaint": "breathing"
+      },
+      "direction": "Филиал с доступной ИВЛ",
+      "specialist": "ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Тяжёлое дыхание требует немедленной оценки.",
+      "instruction": "Сейчас связаться с ОРИТ и определить филиал с доступной ИВЛ; сбор анкеты не должен задерживать помощь.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "specific-diarrhea",
+      "when": {
+        "complaint": "diarrhea",
+        "answers": {
+          "detail_diarrhea_associated": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Указан признак срочности из раздела «Симптомы».",
+      "instruction": "Пригласить на оценку. Для затруднения мочеиспускания по возможности оставить окно УЗИ; для дыхательной недостаточности согласовать с ОРИТ доступность ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "specific-cough",
+      "when": {
+        "complaint": "cough",
+        "answers": {
+          "detail_cough_breathingDanger": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Указан признак срочности из раздела «Симптомы».",
+      "instruction": "Пригласить на оценку. Для затруднения мочеиспускания по возможности оставить окно УЗИ; для дыхательной недостаточности согласовать с ОРИТ доступность ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "specific-urination",
+      "when": {
+        "complaint": "urination",
+        "answers": {
+          "detail_urination_difficulty": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Указан признак срочности из раздела «Симптомы».",
+      "instruction": "Пригласить на оценку. Для затруднения мочеиспускания по возможности оставить окно УЗИ; для дыхательной недостаточности согласовать с ОРИТ доступность ИВЛ.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "postop-anesthesia",
+      "when": {
+        "complaint": "anesthesia",
+        "answers": {
+          "detail_anesthesia_condition": "Есть ухудшение после наркоза / операции"
+        }
+      },
+      "direction": "ОРИТ: ухудшение после наркоза / операции",
+      "specialist": "Дежурный врач ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Ухудшение после вмешательства.",
+      "instruction": "Если это наш пациент — обязательно связаться с ОРИТ даже при закрытом приёме. При выраженном ухудшении направлять на оценку.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "postop-postop",
+      "when": {
+        "complaint": "postop",
+        "answers": {
+          "detail_postop_condition": "Есть ухудшение"
+        }
+      },
+      "direction": "ОРИТ: ухудшение после наркоза / операции",
+      "specialist": "Дежурный врач ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Ухудшение после вмешательства.",
+      "instruction": "Если это наш пациент — обязательно связаться с ОРИТ даже при закрытом приёме. При выраженном ухудшении направлять на оценку.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    },
+    {
+      "id": "vaccine-reaction-20",
+      "when": {
+        "complaint": "vaccination",
+        "answers": {
+          "detail_vaccination_request": "Вопрос после вакцинации",
+          "detail_vaccination_reaction": "Отёк, одышка или нарушение дыхания"
+        }
+      },
+      "direction": "Немедленная ветеринарная помощь",
+      "specialist": "Ближайшая ветеринарная клиника",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Опасная реакция из памятки после вакцинации.",
+      "instruction": "Немедленно обратиться за помощью, не ждать заполнения анкеты и не рекомендовать самостоятельные препараты.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii"
+    },
+    {
+      "id": "vaccine-reaction-21",
+      "when": {
+        "complaint": "vaccination",
+        "answers": {
+          "detail_vaccination_request": "Вопрос после вакцинации",
+          "detail_vaccination_reaction": "Многократная рвота, диарея, чрезмерная вялость"
+        }
+      },
+      "direction": "Немедленная ветеринарная помощь",
+      "specialist": "Ближайшая ветеринарная клиника",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Опасная реакция из памятки после вакцинации.",
+      "instruction": "Немедленно обратиться за помощью, не ждать заполнения анкеты и не рекомендовать самостоятельные препараты.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii"
+    },
+    {
+      "id": "vomiting-blood",
+      "when": {
+        "complaint": "vomiting",
+        "answers": {
+          "detail_vomiting_blood": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Кровь при рвоте — признак срочности.",
+      "instruction": "Пригласить на экстренную оценку. При дыхательной недостаточности согласовать с ОРИТ филиал с доступной ИВЛ. Не задерживать помощь анкетой.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "diarrhea-blood",
+      "when": {
+        "complaint": "diarrhea",
+        "answers": {
+          "detail_diarrhea_blood": "Да"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Кровь при диарее — экстренная оценка.",
+      "instruction": "Пригласить на экстренную оценку. При дыхательной недостаточности согласовать с ОРИТ филиал с доступной ИВЛ. Не задерживать помощь анкетой.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "cannot-urinate",
+      "when": {
+        "complaint": "urination",
+        "answers": {
+          "detail_urination_canUrinate": "Нет"
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Не может помочиться — оценка без ожидания суток.",
+      "instruction": "Пригласить на экстренную оценку. При дыхательной недостаточности согласовать с ОРИТ филиал с доступной ИВЛ. Не задерживать помощь анкетой.",
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+    },
+    {
+      "id": "temperature",
+      "when": {
+        "complaint": "fever",
+        "answers": {
+          "detail_fever_threshold": [
+            "Более 39 °C",
+            "Менее 37 °C"
+          ]
+        }
+      },
+      "direction": "Экстренная оценка",
+      "specialist": "Врач экстренного приёма / ОРИТ",
+      "visitType": "Экстренный",
+      "urgency": "Сейчас",
+      "reason": "Порог температуры из ТРИАЖ клиники.",
+      "instruction": "Пригласить на экстренную оценку. При дыхательной недостаточности согласовать с ОРИТ филиал с доступной ИВЛ. Не задерживать помощь анкетой.",
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
+    }
+  ],
+  "notice": "Для этих ответов однозначный маршрут ещё не выбран. Заполните уточняющие вопросы и используйте показанный регламент; специальные случаи согласовываются только в порядке, прямо указанном в нём."
 }

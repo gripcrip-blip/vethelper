@@ -20,6 +20,6 @@ for (const reproductive of ['Течка сейчас', 'Беременность
 assert.equal(questionVisible({showWhen:{sex:'Девочка'}},call({sex:'Мальчик'}).answers,'vaccination'),false);
 assert.equal(questionVisible({showWhen:{sex:'Девочка'}},call({sex:'Девочка'}).answers,'vaccination'),true);
 assert.match(warnings({request:'Вопрос после вакцинации',reaction:'Отёк, одышка или нарушение дыхания'}), /немедленно обратиться/);
-assert.match(vaccinationAdvice(call({},'Другое'))[0].text, /профильный врач/);
+assert.match(vaccinationAdvice(call({},'Другое'))[0].text, /хорьков и кроликов не вакцинируем/);
 assert.deepEqual(vaccinationAdvice({answers:{complaints:['cough']}}),[]);
 console.log('Vaccination checks passed: age boundaries, calendar months, female conditions, conditional questions, reactions, species.');
