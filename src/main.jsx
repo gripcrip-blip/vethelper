@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./styles.css";
 import { questionVisible, vaccinationAdvice } from "./vaccination.js";
 import { selectRouting, guidanceFor } from "./protocols.js";
+import { stepsFor, answerCall } from "./callFlow.js";
 
 const ACTIVE = "vetcall.activeDraft";
 let db;
@@ -25,31 +26,13 @@ const getAll=()=>transaction("readonly",s=>s.getAll());
 const remove=id=>transaction("readwrite",s=>s.delete(id));
 const clear=()=>transaction("readwrite",s=>s.clear());
 const readActive=()=>{try{const x=JSON.parse(localStorage.getItem(ACTIVE));return x?.status==="draft"?x:null}catch{return null}};
-const newCall=()=>{const now=new Date().toISOString();return{id:crypto.randomUUID(),status:"draft",createdAt:now,updatedAt:now,current:"triage",answers:{}}};
-const load=name=>fetch(import.meta.env.BASE_URL+"data/"+name+"?v=protocols-20261214").then(r=>{if(!r.ok)throw Error(name);return r.json()});
-const names={triage:"Состояние в начале звонка",species:"Вид",speciesOther:"Вид животного",petName:"Кличка",history:"История посещений",owner:"Кто звонит",visitType:"Тип приёма",visitTypeOther:"Тип обращения",age:"Возраст",weight:"Вес",complaints:"Жалобы"};
+const newCall=()=>{const now=new Date().toISOString();return{id:crypto.randomUUID(),status:"draft",createdAt:now,updatedAt:now,current:"flow",answers:{}}};
+const load=name=>fetch(import.meta.env.BASE_URL+"data/"+name+"?v=branches-20261214").then(r=>{if(!r.ok)throw Error(name);return r.json()});
+const names={flow:"Направление обращения",repeatDoctor:"Предыдущий врач",repeatDate:"Предыдущий приём",repeatReason:"Причина повторного обращения",triage:"Состояние в начале звонка",species:"Вид",speciesOther:"Вид животного",petName:"Кличка",history:"История посещений",owner:"Кто звонит",visitType:"Тип приёма",visitTypeOther:"Тип обращения",age:"Возраст",weight:"Вес",complaints:"Жалобы"};
 const age=a=>a?.mode==="category"?a.value:a?.value?a.value+" "+(a.unit||"лет"):"";
 const weight=w=>w?.mode==="category"?w.value:w?.value?w.value+" кг":"";
-function stepsFor(call,q) {
- if(!q)return[]; const a=call.answers||{};
- const s=[
-  ...(q.triage?[q.triage]:[]),
-  {id:"species",title:"Кто к нам едет?",prompt:"Сначала уточним вид животного",type:"choice",field:"species",options:q.species},
-  ...(a.species==="Другое"?[{id:"speciesOther",title:"Какое это животное?",prompt:"Запишите со слов владельца",type:"text",field:"speciesOther"}]:[]),
-  {id:"petName",title:"Как зовут пациента?",prompt:"Кличка поможет сохранить контекст звонка",type:"text",field:"petName"},
-  {id:"history",title:"Были ли у нас раньше?",prompt:"Если владелец не уверен, выберите «Не помню»",type:"choice",field:"history",options:q.history},
-  {id:"owner",title:"Кто звонит?",prompt:"Уточним имя владельца или собеседника",type:"text",field:"owner"},
-  {id:"visitType",title:"Какой нужен приём?",prompt:"Уточните тип обращения",type:"choice",field:"visitType",options:q.visitType},
-  ...(a.visitType==="Другое"?[{id:"visitTypeOther",title:"Уточните тип обращения",prompt:"Запишите запрос владельца",type:"text",field:"visitTypeOther"}]:[]),
-  {id:"age",title:"Сколько лет пациенту?",prompt:"Точный возраст или примерная категория",type:"age"},
-  {id:"weight",title:"Какой вес пациента?",prompt:"Точный вес, категория или «Не знаю»",type:"weight"},
-  {id:"complaints",title:"С чем обращается владелец?",prompt:"Можно выбрать несколько пунктов",type:"complaints",options:q.complaints}
- ];
- for(const id of a.complaints||[]) for(const x of q.complaints.find(c=>c.id===id)?.questions||[]) {if(questionVisible(x,a,id))s.push({...x,id:"detail_"+id+"_"+x.id,field:"detail_"+id+"_"+x.id,type:x.type==="choice"?"choice":"text",inputType:x.type==="date"?"date":"text",options:(x.options||[]).map(value=>typeof value==="string"?{value}:value)});}
- return [...s,{id:"result",title:"Сводка звонка",prompt:"Проверьте ответы и дальнейший шаг",type:"result"}];
-}
 function rowsFor(call,q) {
- const a=call?.answers||{}, val={triage:a.triage,species:a.species==="Другое"?a.speciesOther:a.species,petName:a.petName,history:a.history,owner:a.owner,visitType:a.visitType==="Другое"?a.visitTypeOther:a.visitType,age:age(a.age),weight:weight(a.weight),complaints:(a.complaints||[]).map(id=>q?.complaints?.find(c=>c.id===id)?.label||id).join(", ")};
+ const a=call?.answers||{}, val={flow:a.flow,repeatDoctor:a.repeatDoctor,repeatDate:a.repeatDate,repeatReason:a.repeatReason,triage:a.triage,species:a.species==="Другое"?a.speciesOther:a.species,petName:a.petName,history:a.history,owner:a.owner,visitType:a.visitType==="Другое"?a.visitTypeOther:a.visitType,age:age(a.age),weight:weight(a.weight),complaints:(a.complaints||[]).map(id=>q?.complaints?.find(c=>c.id===id)?.label||id).join(", ")};
  const rows=Object.entries(val).filter(([,v])=>v).map(([id,value])=>({id,label:names[id],value}));
  for(const id of a.complaints||[]) for(const x of q?.complaints?.find(c=>c.id===id)?.questions||[]) {const k="detail_"+id+"_"+x.id;if(a[k]&&questionVisible(x,a,id))rows.push({id:k,label:x.title,value:a[k]})}
  return rows;
@@ -101,14 +84,14 @@ function CallRow({call,open,remove}){
 function Wizard({call,setCall,data,saving,finish,copy,toKB}){
  const [summaryOpen,setSummaryOpen]=useState(false);
  const steps=stepsFor(call,data.questions),idx=Math.max(0,steps.findIndex(s=>s.id===call.current)),step=steps[idx],rows=rowsFor(call,data.questions),route=routingFor(call,data.routing);
- const update=(field,value,auto=false)=>{const updated={...call,answers:{...call.answers,[field]:value},updatedAt:new Date().toISOString()};for(const c of data.questions.complaints)for(const q of c.questions||[])if(!(updated.answers.complaints||[]).includes(c.id)||!questionVisible(q,updated.answers,c.id))delete updated.answers["detail_"+c.id+"_"+q.id];if(auto){const list=stepsFor(updated,data.questions),i=list.findIndex(s=>s.id===updated.current);updated.current=selectRouting(updated,data.routing).emergency?"result":list[Math.min(i+1,list.length-1)].id}setCall(updated);try{localStorage.setItem(ACTIVE,JSON.stringify(updated))}catch{}};
+ const update=(field,value,auto=false)=>{const updated=answerCall(call,field,value,data.questions);if(auto){const list=stepsFor(updated,data.questions),i=list.findIndex(s=>s.id===updated.current);updated.current=selectRouting(updated,data.routing).emergency?"result":list[Math.min(i+1,list.length-1)].id}setCall(updated);try{localStorage.setItem(ACTIVE,JSON.stringify(updated))}catch{}};
  const go=id=>{const updated={...call,current:id,updatedAt:new Date().toISOString()};setCall(updated);try{localStorage.setItem(ACTIVE,JSON.stringify(updated))}catch{}};
  const advance=()=>go(steps[Math.min(idx+1,steps.length-1)].id),back=()=>idx&&go(steps[idx-1].id);
  const percent=Math.round(idx/Math.max(1,steps.length-1)*100);
  return <div className="call-layout"><section className="wizard"><div className="crumb"><button onClick={back} disabled={!idx}>← Назад</button><span> / Звонок</span><button className="my-answers" onClick={()=>setSummaryOpen(true)}>Мои ответы　{rows.length}</button><small className={"saving "+saving}>{saving==="error"?"Ошибка сохранения":saving==="saving"?"Сохранение…":"Сохранено"}</small></div><div className="progress-info"><small>АНКЕТА ЗВОНКА</small><b>{String(idx+1).padStart(2,"0")} <i>/ {steps.length}</i></b></div><div className="progress"><span style={{width:percent+"%"}}/></div>
- <div className="urgent"><b>!　Возможна экстренная ситуация?</b><span>Остановите анкету и подключите дежурного врача по протоколу ОРИТ.</span><button onClick={toKB}>Открыть ТРИАЖ ↗</button></div>
+ {step.id!=="flow"&&<div className="urgent"><b>!　Возможна экстренная ситуация?</b><span>Остановите анкету и подключите дежурного врача по протоколу ОРИТ.</span><button onClick={toKB}>Открыть ТРИАЖ ↗</button></div>}
  <section className="question"><small>{step.id==="result"?"ИТОГ":"ВОПРОС"}　·　{idx+1}</small><h2>{step.title}</h2><p>{step.prompt}</p>{route.emergency&&step.id!=="result"&&<div className="emergency-alert" role="alert"><b>Экстренное действие: {route.emergency.direction}</b><p>{route.emergency.instruction}</p><a href={route.emergency.source} target="_blank" rel="noreferrer">Регламент клиники ↗</a><button className="primary" onClick={()=>go("result")}>Перейти к итогу без остальных вопросов →</button></div>}{step.hint&&<div className="field-hint">{step.hint}</div>}{step.id.startsWith("detail_vaccination_")&&<VaccinationAdvice call={call} data={data}/>}<ProtocolGuidance call={call} data={data} current={step.id}/>
- {step.type==="choice"&&<div className="choices">{step.options.map((o,i)=><button className="choice" key={o.value} onClick={()=>update(step.field,o.value,true)}><small>{i+1}</small><b>{o.value}</b><i>↗</i></button>)}</div>}
+ {step.type==="choice"&&<div className="choices">{step.options.map((o,i)=><button className="choice" key={o.value} onClick={()=>update(step.field,o.value,true)}><small>{i+1}</small><span className="choice-label"><b>{o.value}</b>{o.hint&&<small>{o.hint}</small>}</span><i>↗</i></button>)}</div>}
  {step.type==="text"&&<div className="input-step"><input type={step.inputType||"text"} value={call.answers[step.field]||""} placeholder={step.placeholder||"Введите ответ…"} onChange={e=>update(step.field,e.target.value)} onKeyDown={e=>e.key==="Enter"&&advance()}/><div className="actions"><button className="primary" onClick={advance}>Продолжить →</button><button className="link" onClick={advance}>Пропустить</button></div></div>}
  {step.type==="age"&&<div className="input-step"><label>Точный возраст<input placeholder="Например, 4" inputMode="decimal" value={call.answers.age?.mode==="exact"?call.answers.age.value:""} onChange={e=>update("age",{mode:"exact",value:e.target.value,unit:call.answers.age?.unit||"лет"})}/></label><div className="pills">{["Щенок / котёнок","Взрослое животное","Пожилое животное","Не знаю"].map(x=><button className={call.answers.age?.value===x?"selected":""} key={x} onClick={()=>update("age",{mode:"category",value:x})}>{x}</button>)}</div><div className="actions"><button className="primary" onClick={advance}>Продолжить →</button><button className="link" onClick={advance}>Пропустить</button></div></div>}
  {step.type==="weight"&&<div className="input-step"><label>Точный вес, кг<input type="number" min="0" step="0.1" placeholder="Например, 8,5" value={call.answers.weight?.mode==="exact"?call.answers.weight.value:""} onChange={e=>update("weight",{mode:"exact",value:e.target.value})}/></label><div className="pills">{["Маленькое","Среднее","Крупное","Не знаю"].map(x=><button className={call.answers.weight?.value===x?"selected":""} key={x} onClick={()=>update("weight",{mode:"category",value:x})}>{x}</button>)}</div><div className="actions"><button className="primary" onClick={advance}>Продолжить →</button><button className="link" onClick={advance}>Пропустить</button></div></div>}
@@ -120,7 +103,7 @@ function Wizard({call,setCall,data,saving,finish,copy,toKB}){
 function Summary({call,data,rows,route,go,copy}){
  const map=new Map(rows.map(x=>[x.id,x]));
  return <aside className="summary panel"><small>СОБРАННАЯ ИНФОРМАЦИЯ</small><h3>Уже выбрано <i>{rows.length}</i></h3><div className="patient-head"><b>{call.answers.petName||"Новый пациент"}</b><small>{call.answers.species||"Вид не указан"}　● LIVE</small></div>
- {["triage","species","petName","history","owner","visitType","age","weight","complaints"].map(id=>{let r=map.get(id),key=id;if(id==="species"&&call.answers.species==="Другое"){r={label:names.species,value:call.answers.speciesOther||"Другое"};key="speciesOther"}if(id==="visitType"&&call.answers.visitType==="Другое"){r={label:names.visitType,value:call.answers.visitTypeOther||"Другое"};key="visitTypeOther"}return r?<button className="summary-row" key={id} onClick={()=>go(key)}>✓　{r.label}<b>{r.value}</b>↗</button>:<div className="summary-row pending" key={id}>·　{names[id]}<small>Ожидает</small></div>})}
+ {["flow","triage","species","petName","history","owner","visitType","repeatDoctor","repeatDate","repeatReason","age","weight","complaints"].filter(id=>id==="complaints"||map.has(id)||stepsFor(call,data.questions).some(s=>s.id===id)).map(id=>{let r=map.get(id),key=id;if(id==="species"&&call.answers.species==="Другое"){r={label:names.species,value:call.answers.speciesOther||"Другое"};key="speciesOther"}if(id==="visitType"&&call.answers.visitType==="Другое"){r={label:names.visitType,value:call.answers.visitTypeOther||"Другое"};key="visitTypeOther"}if(id==="complaints"&&!stepsFor(call,data.questions).some(s=>s.id===key)){key=stepsFor(call,data.questions).find(s=>s.id.startsWith("detail_"))?.id||"flow"}return r?<button className="summary-row" key={id} onClick={()=>go(key)}>✓　{r.label}<b>{r.value}</b>↗</button>:<div className="summary-row pending" key={id}>·　{names[id]}<small>Ожидает</small></div>})}
  {(call.answers.complaints||[]).map(id=>{const s=stepsFor(call,data.questions).find(x=>x.id.startsWith("detail_"+id+"_"));if(!s)return null;return <button className="summary-row" key={id} onClick={()=>go(s.id)}>↳　{s.title}<b>Уточнить ↗</b></button>})}
  <div className="route-mini"><b>{route.emergency?"!":"ⓘ"}</b><span><small>{route.emergency?"ЭКСТРЕННО":"МАРШРУТИЗАЦИЯ"}</small><strong>{route.emergency?.direction||route.route?.direction||"Заполните уточнения"}</strong></span></div><button className="outline full" disabled={!rows.length} onClick={copy}>Скопировать сводку　⧉</button><small className="saved-note">● Сохраняется автоматически</small></aside>
 }

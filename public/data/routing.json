@@ -426,6 +426,26 @@
       "visitType": "По истории и причине обращения",
       "urgency": "Ближайшее подходящее время",
       "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/vrac-povedenceskoi-mediciny"
+    },
+    {
+      "id": "tests-blood",
+      "when": {
+        "complaint": "tests",
+        "answers": {
+          "detail_tests_material": "Кровь",
+          "detail_tests_prescription": [
+            "Нашей клиники",
+            "Сторонней клиники"
+          ]
+        }
+      },
+      "direction": "Взятие крови в процедурном кабинете",
+      "specialist": "Процедурный врач",
+      "visitType": "Взятие крови",
+      "urgency": "По назначению",
+      "reason": "Взятие крови выполняет процедурный кабинет. Сверить название исследования и подготовку с назначением.",
+      "instruction": "Проверить назначение и подготовку, ориентировать по графику процедурного кабинета.",
+      "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
     }
   ],
   "emergencyRules": [

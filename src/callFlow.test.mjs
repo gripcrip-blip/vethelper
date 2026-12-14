@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { stepsFor, answerCall } from './callFlow.js';
+import { selectRouting } from './protocols.js';
+const read = file => JSON.parse(readFileSync(new URL('../public/data/' + file, import.meta.url), 'utf8'));
+const q = read('questions.json');
+const routing = read('routing.json');
+const blank = { current:'flow', answers:{} };
+const ids = call => stepsFor(call, q).map(s => s.id);
+assert.equal(ids(blank)[0], 'flow');
+assert.deepEqual(q.entry.options.map(o => o.value), ['Срочно','Планово','Повторно','Анализы','Вакцинация']);
+assert.deepEqual(ids(blank).filter(x => x === 'triage'), []);
+for (const flow of q.entry.options.map(o => o.value)) {
+  const call = answerCall(blank, 'flow', flow, q);
+  assert.equal(ids(call)[1], flow === 'Срочно' ? 'triage' : 'species');
+  assert.equal(ids(call).includes('triage'), flow === 'Срочно');
+  if (flow === 'Вакцинация' || flow === 'Анализы') {
+    assert.ok(!ids(call).includes('complaints'));
+    assert.ok(!ids(call).includes('visitType'));
+    const complaint = flow === 'Вакцинация' ? 'vaccination' : 'tests';
+    assert.deepEqual(call.answers.complaints, [complaint]);
+    assert.ok(ids(call).some(id => id.startsWith('detail_' + complaint + '_')));
+    assert.ok(!ids(call).some(id => id.startsWith('detail_' + (complaint === 'tests' ? 'vaccination' : 'tests') + '_')));
+  }
+  if (flow === 'Повторно') {
+    assert.equal(call.answers.visitType, 'Повторный');
+    for (const id of ['repeatDoctor','repeatDate','repeatReason']) assert.ok(ids(call).includes(id));
+  }
+}
+const previous = {current:'result', answers:{flow:'Срочно',triage:q.triage.options[0].value,species:'Кошка',petName:'Тест',owner:'Тест',age:{mode:'exact',value:'3'},complaints:['breathing'],detail_breathing_onset:'сегодня',repeatDoctor:'Старый врач'}};
+const changed = answerCall(previous, 'flow', 'Вакцинация', q);
+assert.equal(changed.answers.petName, 'Тест');
+assert.equal(changed.answers.owner, 'Тест');
+assert.equal(changed.answers.age.value, '3');
+assert.equal(changed.answers.triage, undefined);
+assert.equal(changed.answers.detail_breathing_onset, undefined);
+assert.equal(changed.answers.repeatDoctor, undefined);
+assert.equal(selectRouting(changed,routing).emergency, undefined);
+const same = answerCall({...changed,answers:{...changed.answers,detail_vaccination_request:'Записаться на вакцинацию'}},'flow','Вакцинация',q);
+assert.equal(same.answers.detail_vaccination_request,'Записаться на вакцинацию');
+const old = {current:'detail_vaccination_request',answers:{complaints:['vaccination'],species:'Кошка'}};
+assert.ok(ids(old).includes(old.current));
+assert.ok(ids({current:'triage',answers:{}}).includes('triage'));
+console.log('Call flow checks passed: five branches, automatic topics, repeat questions, branch changes, legacy drafts.');
