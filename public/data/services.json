@@ -1,0 +1,14 @@
+[
+  { "id": "vaccination", "name": "Вакцинация", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia" },
+  { "id": "microchip", "name": "Чипирование", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/cipirovanie" },
+  { "id": "deworming", "name": "Дегельминтизация", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/degelmintizaciia" },
+  { "id": "procedures", "name": "Процедуры", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/procedury" },
+  { "id": "euthanasia", "name": "Эвтаназия и кремация", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/evtanaziia-i-kremaciia" },
+  { "id": "travel", "name": "Справки на выезд", "category": "Терапия", "href": "https://notes.duocor.ru/books/terapiia/page/spravki-na-vyezd" },
+  { "id": "ultrasound", "name": "УЗИ", "category": "Визуальная диагностика", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/uzi-obshhee" },
+  { "id": "xray", "name": "Рентген", "category": "Визуальная диагностика", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/rentgen" },
+  { "id": "ct", "name": "Компьютерная томография", "category": "Визуальная диагностика", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/kt" },
+  { "id": "mri", "name": "Магнитно-резонансная томография", "category": "Визуальная диагностика", "href": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/mrt" },
+  { "id": "surgery", "name": "Хирургический приём", "category": "Хирургия", "href": "https://notes.duocor.ru/books/xirurgiia/page/vraci" },
+  { "id": "orthopedics", "name": "Ортопедический приём", "category": "Хирургия", "href": "https://notes.duocor.ru/books/xirurgiia/page/ortoped" }
+]

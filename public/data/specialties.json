@@ -1,0 +1,11 @@
+[
+  { "id": "therapy", "name": "Терапия", "description": "Направление клиники" },
+  { "id": "surgery", "name": "Хирургия", "description": "Направление клиники" },
+  { "id": "imaging", "name": "Визуальная диагностика", "description": "УЗИ, рентген, КТ и МРТ" },
+  { "id": "orit", "name": "ОРИТ", "description": "Отделение реанимации и интенсивной терапии" },
+  { "id": "dermatology", "name": "Дерматология", "description": "Направление клиники" },
+  { "id": "cardiology", "name": "Кардиология", "description": "Направление клиники" },
+  { "id": "neurology", "name": "Неврология", "description": "Направление клиники" },
+  { "id": "dentistry", "name": "Стоматология", "description": "Направление клиники" },
+  { "id": "reproduction", "name": "Репродукция", "description": "Направление клиники" }
+]

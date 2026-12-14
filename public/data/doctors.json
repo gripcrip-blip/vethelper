@@ -1,0 +1,810 @@
+[
+  {
+    "name": "Аббясов Ренат Ильдарович",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/abbyasov-renat-ildarovich/"
+  },
+  {
+    "name": "Аверина Варвара Константиновна",
+    "positions": [
+      "Стоматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/averina-varvara-konstantinovna/"
+  },
+  {
+    "name": "Алимова Алина Руслановна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/alimova-alina-ruslanovna-/"
+  },
+  {
+    "name": "Ананьева Надежда Вячеславовна",
+    "positions": [
+      "Дерматолог",
+      "Диетолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ananeva-nadezhda-vyacheslavovna/"
+  },
+  {
+    "name": "Банных Наталья Рифовна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/bannykh-natalya-rifovna/"
+  },
+  {
+    "name": "Батькова Елена Юрьевна",
+    "positions": [
+      "Стоматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/batkova-elena-yurevna/"
+  },
+  {
+    "name": "Бахвалова Татьяна Валентиновна",
+    "positions": [
+      "Координатор Службы Заботы"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/bakhvalova-tatyana-valentinovna/"
+  },
+  {
+    "name": "Белоусова Яна Ярославовна",
+    "positions": [
+      "Дерматолог",
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/belousova-yana-yaroslavovna/"
+  },
+  {
+    "name": "Боброва Екатерина Юрьевна",
+    "positions": [
+      "Терапевт",
+      "Эндокринолог",
+      "Гематолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/bobrova-ekaterina-yurevna/"
+  },
+  {
+    "name": "Бойкова Анна Александровна",
+    "positions": [
+      "Офтальмолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/boykova-anna-aleksandrovna/"
+  },
+  {
+    "name": "Болонова Нина Владимировна",
+    "positions": [
+      "Процедурный врач"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/bolonova-nina-vladimirovna/"
+  },
+  {
+    "name": "Бостриков Виталий Викторович",
+    "positions": [
+      "Эндоскопист",
+      "Хирург",
+      "Ортопед-травматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/bostrikov-vitaliy-viktorovich-/"
+  },
+  {
+    "name": "Буравова Татьяна Вячеславовна",
+    "positions": [
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/buravova-tatyana-vyacheslavovna/"
+  },
+  {
+    "name": "Валова Ольга Владимировна",
+    "positions": [
+      "Терапевт",
+      "Гастроэнтеролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/valova-olga-vladimirovna/"
+  },
+  {
+    "name": "Вансяцкая Виктория Константиновна",
+    "positions": [
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/vansyatskaya-viktoriya-konstantinovna/"
+  },
+  {
+    "name": "Власенко Анна Павловна",
+    "positions": [
+      "Офтальмолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/vlasenko-pnna-pavlovna/"
+  },
+  {
+    "name": "Галицкая Анастасия Михайловна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/galitskaya-anastasiya-mikhaylovna/"
+  },
+  {
+    "name": "Гарипова Лилия Равилевна",
+    "positions": [
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/garipova-liliya-ravilevna/"
+  },
+  {
+    "name": "Гвоздикина Ксения Александровна",
+    "positions": [
+      "Эндоскопист",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/khabarova-kseniya-aleksandrovna/"
+  },
+  {
+    "name": "Горбунов Илья Андреевич",
+    "positions": [
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/gorbunov-ilya-andreevich/"
+  },
+  {
+    "name": "Гришковская Валентина Валентиновна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/grishkovskaya-valentina-valentinovna/"
+  },
+  {
+    "name": "Громова Алёна Львовна",
+    "positions": [
+      "Врач ОРИТ",
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/gromova-alena-lvovna/"
+  },
+  {
+    "name": "Гусакова Ольга Викторовна",
+    "positions": [
+      "Невролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/gusakova-olga-viktorovna/"
+  },
+  {
+    "name": "Дашичева Ольга Викторовна",
+    "positions": [
+      "Врач поведенческой медицины"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/dashicheva-olga-viktorovna/"
+  },
+  {
+    "name": "Дегтерев Георгий Денисович",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/degterev-georgiy-denisovich/"
+  },
+  {
+    "name": "Демина Ульяна Юрьевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/demina-ulyana-yurevna/"
+  },
+  {
+    "name": "Денисюк Юлия Павловна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/denisyuk-yuliya-pavlovna-/"
+  },
+  {
+    "name": "Дерюгина Наталья Андреевна",
+    "positions": [
+      "Врач МРТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/deryugina-natalya-andreevna/"
+  },
+  {
+    "name": "Дроздецкая Илга Дмитриевна",
+    "positions": [
+      "Гастроэнтеролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/drozdetskaya-ilga-dmitrievna/"
+  },
+  {
+    "name": "Егорова Любовь Дмитриевна",
+    "positions": [
+      "Офтальмолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/egorova-lyubov-dmitrievna/"
+  },
+  {
+    "name": "Ежелая Анастасия Сергеевна",
+    "positions": [
+      "Офтальмолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ezhelaya-anastasiya-sergeevna/"
+  },
+  {
+    "name": "Еремицкая Валерия Владиславна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/eremitskaya-valeriya-vladislavna/"
+  },
+  {
+    "name": "Ерина Ирина Анатольевна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/erina-irina-anatolevna/"
+  },
+  {
+    "name": "Ермаков Всеволод Борисович",
+    "positions": [
+      "Эндоскопист",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ermakov-vsevolod-borisovich/"
+  },
+  {
+    "name": "Жиндаева Мария Ивановна",
+    "positions": [
+      "Терапевт",
+      "Онколог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/zhindaeva-mariya-ivanovna-/"
+  },
+  {
+    "name": "Иванов Дмитрий Александрович",
+    "positions": [
+      "Врач ОРИТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ivanov-dmitriy-aleksandrovich-/"
+  },
+  {
+    "name": "Иванова Екатерина Валентиновна",
+    "positions": [
+      "Ведущий кардиолог",
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ivanova-ekaterina-valentinovna/"
+  },
+  {
+    "name": "Иванова Елизавета Александровна",
+    "positions": [
+      "Терапевт",
+      "Эндокринолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ivanova-elizaveta-aleksandrovna/"
+  },
+  {
+    "name": "Калабухова Анна Александровна",
+    "positions": [
+      "Процедурный врач"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kalabukhova-anna-aleksandrovna-/"
+  },
+  {
+    "name": "Карпенко Маруся Михайловна",
+    "positions": [
+      "Врач МРТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/karpenko-mariya-mikhaylovna/"
+  },
+  {
+    "name": "Карпичева Анна Геннадьевна",
+    "positions": [
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/karpicheva-anna-gennadevna/"
+  },
+  {
+    "name": "Катюхина Ольга Денисовна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/katyukhina-olga-denisovna/"
+  },
+  {
+    "name": "Кирпиков Павел Викторович",
+    "positions": [
+      "Терапевт",
+      "Пульмонолог",
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kirpikov-pavel-viktorovich/"
+  },
+  {
+    "name": "Ковалева Елена Владимировна",
+    "positions": [
+      "Врач МРТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kovaleva-elena-vladimirovna/"
+  },
+  {
+    "name": "Колесник Виктория Романовна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/milovanova-viktoriya-romanovna-/"
+  },
+  {
+    "name": "Колотов Евгений Олегович",
+    "positions": [
+      "Врач ОРИТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kolotov-evgeniy-olegovich/"
+  },
+  {
+    "name": "Колтанюк Ольга Сергеевна",
+    "positions": [
+      "Дерматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/koltanyuk-olga-sergeevna/"
+  },
+  {
+    "name": "Колыбашкина Мария Вадимовна",
+    "positions": [
+      "Процедурный врач",
+      "Врач палаты пробуждения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kolybashkina-mariya-vadimovna/"
+  },
+  {
+    "name": "Кондратьева Полина Игоревна",
+    "positions": [
+      "Врач палаты пробуждения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kondrateva-polina-igorevna/"
+  },
+  {
+    "name": "Коновалова Анастасия Дмитриевна",
+    "positions": [
+      "Экзотолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/konovalova-anastasiya-dmitrievna/"
+  },
+  {
+    "name": "Координатор Службы Заботы",
+    "positions": [
+      "Невролог",
+      "Нейрохирург",
+      "Нефролог",
+      "Онколог",
+      "Ортопед-травматолог",
+      "Офтальмолог",
+      "Процедурный врач",
+      "Пульмонолог",
+      "Реабилитолог",
+      "Репродуктолог-неонатолог",
+      "Руководитель группы компаний",
+      "Специалист по диким хищным животным",
+      "Стоматолог",
+      "Терапевт",
+      "Уролог",
+      "Хирург",
+      "Экзотолог",
+      "Эндокринолог",
+      "Эндоскопист"
+    ],
+    "href": null
+  },
+  {
+    "name": "Корольчук Михаил Витальевич",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/korolchuk-mikhail-vitalevich-/"
+  },
+  {
+    "name": "Краснолуцкая Зинаида Антоновна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/krasnolutskaya-zinaida-antonovna/"
+  },
+  {
+    "name": "Кривчикова Анастасия Алексеевна",
+    "positions": [
+      "Терапевт",
+      "Пульмонолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/krivchikova-anastasiya-alekseevna/"
+  },
+  {
+    "name": "Кручинина Мария Игоревна",
+    "positions": [
+      "Дерматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kruchinina-mariya-igorevna/"
+  },
+  {
+    "name": "Кулага Анна Викторовна",
+    "positions": [
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/kulaga-anna-viktorovna/"
+  },
+  {
+    "name": "Левицкая Александра Максимовна",
+    "positions": [
+      "Терапевт",
+      "Уролог",
+      "Нефролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/levitskaya-aleksandra-maksimovna/"
+  },
+  {
+    "name": "Мамбетшаев Ходжамет Сиранович",
+    "positions": [
+      "Терапевт",
+      "Онколог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/mambetshaev-khodzhamet-siranovich/"
+  },
+  {
+    "name": "Мамонтова Александра Олеговна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/mamontova-aleksandra-olegovna-/"
+  },
+  {
+    "name": "Мерзликина Екатерина Сергеевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/merzlikina-ekaterina-sergeevna/"
+  },
+  {
+    "name": "Мирошниченко Дарья Вячеславовна",
+    "positions": [
+      "Реабилитолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/miroshnichenko-darya-vyacheslavovna/"
+  },
+  {
+    "name": "Нагайка Маргарита Евгеньевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/nagayka-margarita-evgenevna/"
+  },
+  {
+    "name": "Неминова Данара Андреевна",
+    "positions": [
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/neminova-danara-andreevna-/"
+  },
+  {
+    "name": "Нестеренко Елизавета Сергеевна",
+    "positions": [
+      "Врач ОРИТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/nesterenko-elizaveta-sergeevna/"
+  },
+  {
+    "name": "Нефедова Дарья Алексеевна",
+    "positions": [
+      "Врач отделения лаборатории"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/nefedova-darya-alekseevna/"
+  },
+  {
+    "name": "Николаева Ольга Андреевна",
+    "positions": [
+      "Анестезиолог",
+      "Главный врач"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/nikolaeva-olga-andreevna/"
+  },
+  {
+    "name": "Новиков Константин Игоревич",
+    "positions": [
+      "Ведущий хирург",
+      "Эндоскопист",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/novikov-konstantin-igorevich/"
+  },
+  {
+    "name": "Ольшанская Алина Вячеславовна",
+    "positions": [
+      "Врач ОРИТ",
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/olshanskaya-alina-vyacheslavovna/"
+  },
+  {
+    "name": "Ошкаева Юлия Александровна",
+    "positions": [
+      "Процедурный врач"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/oshkaeva-yuliya-aleksandrovna-/"
+  },
+  {
+    "name": "Пищальникова Марина Сергеевна",
+    "positions": [
+      "Врач ОРИТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/pishchalnikova-marina-sergeevna/"
+  },
+  {
+    "name": "Плахотина Елена Юрьевна",
+    "positions": [
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/plakhotina-elena-yurevna/"
+  },
+  {
+    "name": "Пономарева Любовь Викторовна",
+    "positions": [
+      "Координатор Службы Заботы"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ponomareva-lyubov-viktorovna/"
+  },
+  {
+    "name": "Пыльский Глеб Александрович",
+    "positions": [
+      "Терапевт",
+      "Инфекционист"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/pylskiy-gleb-aleksandrovich/"
+  },
+  {
+    "name": "Рогозина Елизавета Игоревна",
+    "positions": [
+      "Невролог",
+      "Нейрохирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/rogozina-elizaveta-igorevna-/"
+  },
+  {
+    "name": "Ропотихина Арина Сергеевна",
+    "positions": [
+      "Процедурный врач"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ropotikhina-arina-sergeevna-/"
+  },
+  {
+    "name": "Рубанов Максим Вячеславович",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/rubanov-maksim-vyacheslavovich/"
+  },
+  {
+    "name": "Рудес Екатерина Александровна",
+    "positions": [
+      "Терапевт"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/rudes-ekaterina-aleksandrovna-/"
+  },
+  {
+    "name": "Рыжкина Мария Сергеевна",
+    "positions": [
+      "Хирург",
+      "Ортопед-травматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ryzhkina-mariya-sergeevna/"
+  },
+  {
+    "name": "Сабирова Рузанна Фархатовна",
+    "positions": [
+      "Координатор Службы Заботы"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/sabirova-ruzanna-farkhatovna/"
+  },
+  {
+    "name": "Садовник Екатерина Андреевна",
+    "positions": [
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/sadovnik-ekaterina-andreevna/"
+  },
+  {
+    "name": "Самойлова Виктория Викторовна",
+    "positions": [
+      "Эндоскопист",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/samoylova-viktoriya-viktorovna/"
+  },
+  {
+    "name": "Саруман Кристина Александровна",
+    "positions": [
+      "Стоматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/byrgazova-kristina-aleksandrovna/"
+  },
+  {
+    "name": "Сергеева Ольга Сергеевна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/sergeeva-olga-sergeevna/"
+  },
+  {
+    "name": "Сергиенко Арина Витальевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/sergienko-arina-vitalevna/"
+  },
+  {
+    "name": "Сердюк Владислав Валентинович",
+    "positions": [
+      "Ведущий хирург",
+      "Невролог",
+      "Нейрохирург",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/serdyuk-vladislav-valentinovich/"
+  },
+  {
+    "name": "Соколова Анастасия Львовна",
+    "positions": [
+      "Хирург",
+      "Онколог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/sokolova-anastasiya-lvovna/"
+  },
+  {
+    "name": "Солдаева Полина Витальевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/soldaeva-polina-vitalevna/"
+  },
+  {
+    "name": "Строгуш Полина Андреевна",
+    "positions": [
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/plotnikova-polina-andreevna/"
+  },
+  {
+    "name": "Сурикова Регина Юрьевна",
+    "positions": [
+      "Уролог",
+      "Нефролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/surikova-regina-yurevna/"
+  },
+  {
+    "name": "Сусалко Юлия Сергеевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/susalko-yuliya-sergeevna/"
+  },
+  {
+    "name": "Татаринцев Сергей Александрович",
+    "positions": [
+      "Ведущий хирург",
+      "Эндоскопист",
+      "Хирург",
+      "Руководитель группы компаний"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/tatarintsev-sergey-aleksandrovich/"
+  },
+  {
+    "name": "Тишина Мария Александровна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/tishina-mariya-aleksandrovna/"
+  },
+  {
+    "name": "Топало Павел Алексеевич",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/topalo-pavel-alekseevich/"
+  },
+  {
+    "name": "Травкина Александра Юрьевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/travkina-aleksandra-yurevna/"
+  },
+  {
+    "name": "Украинец Светлана Дмитриевна",
+    "positions": [
+      "Терапевт",
+      "Врач приемного отделения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/ukrainets-svetlana-dmitrievna/"
+  },
+  {
+    "name": "Федорова Анна Руслановна",
+    "positions": [
+      "Врач ОРИТ"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/fedorova-anna-ruslanovna/"
+  },
+  {
+    "name": "Фокина Людмила Алексеевна",
+    "positions": [
+      "Эндоскопист",
+      "Хирург"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/fokina-lyudmila-alekseevna/"
+  },
+  {
+    "name": "Хомутинник Екатерина Игоревна",
+    "positions": [
+      "Эндоскопист",
+      "Хирург",
+      "Онколог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/khomutinnik-ekaterina-igorevna/"
+  },
+  {
+    "name": "Челнокова Вероника Вячеславовна",
+    "positions": [
+      "Врач визуальной диагностики"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/chelnokova-veronika-vyacheslavovna/"
+  },
+  {
+    "name": "Четвергова Варвара Николаевна",
+    "positions": [
+      "Нефролог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/chetvergova-varvara-nikolaevna/"
+  },
+  {
+    "name": "Чингина Марина Юрьевна",
+    "positions": [
+      "Координатор Службы Заботы"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/chingina-marina-yurevna/"
+  },
+  {
+    "name": "Шапорева Светлана Алексеевна",
+    "positions": [
+      "Врач палаты пробуждения"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/shaporeva-svetlana-alekseevna/"
+  },
+  {
+    "name": "Шилов Петр Сергеевич",
+    "positions": [
+      "Хирург",
+      "Ортопед-травматолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/shilov-petr-sergeevich/"
+  },
+  {
+    "name": "Шитова Александра Дмитриевна",
+    "positions": [
+      "Терапевт"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/shitova-aleksandra-dmitrievna/"
+  },
+  {
+    "name": "Юрина Мария Сергеевна",
+    "positions": [
+      "Анестезиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/yurina-mariya-sergeevna-/"
+  },
+  {
+    "name": "Юрлова Диана Андреевна",
+    "positions": [
+      "Кардиолог"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/yurlova-diana-andreevna-/"
+  },
+  {
+    "name": "Ярмоленко Инна Денисовна",
+    "positions": [
+      "Терапевт"
+    ],
+    "href": "https://duocor.ru/nashi-spetsialisty/yarmolenko-inna-denisovna/"
+  }
+]

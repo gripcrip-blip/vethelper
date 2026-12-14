@@ -1,0 +1,95 @@
+{
+  "species": [
+    { "value": "Кошка", "hint": "Кошка" },
+    { "value": "Собака", "hint": "Собака" },
+    { "value": "Другое", "hint": "Другое животное" }
+  ],
+  "history": [
+    { "value": "Да, посещал(а)" },
+    { "value": "Нет" },
+    { "value": "Не помню" }
+  ],
+  "visitType": [
+    { "value": "Первичный" },
+    { "value": "Повторный" },
+    { "value": "Контрольный осмотр" },
+    { "value": "Другое" }
+  ],
+  "complaints": [
+    { "id": "appetite", "label": "Отказ от еды", "icon": "◒", "questions": [
+      { "id": "duration", "title": "Как давно животное не ест?", "type": "text", "placeholder": "Например, со вчерашнего вечера" },
+      { "id": "water", "title": "Пьёт ли животное воду?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "other", "title": "Есть ли другие замеченные изменения?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "vomiting", "label": "Рвота", "icon": "↗", "questions": [
+      { "id": "onset", "title": "Когда началась рвота?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "frequency", "title": "Как часто это происходит?", "type": "text", "placeholder": "Количество эпизодов или частота" },
+      { "id": "blood", "title": "Владелец замечал кровь?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "appetite", "title": "Как изменился аппетит?", "type": "choice", "options": ["Ест как обычно", "Ест меньше", "Не ест", "Не знаю"] },
+      { "id": "water", "title": "Как животное пьёт?", "type": "choice", "options": ["Как обычно", "Больше обычного", "Меньше обычного", "Не пьёт", "Не знаю"] },
+      { "id": "other", "title": "Какие ещё симптомы замечены?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "diarrhea", "label": "Диарея", "icon": "≈", "questions": [
+      { "id": "onset", "title": "Когда началось?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "frequency", "title": "Как часто бывает стул?", "type": "text", "placeholder": "Количество или частота" },
+      { "id": "blood", "title": "Владелец замечал кровь?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "other", "title": "Есть ли рвота или другие изменения?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "urination", "label": "Проблемы с мочеиспусканием", "icon": "◌", "questions": [
+      { "id": "duration", "title": "Как давно появились проблемы?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "canUrinate", "title": "Получается ли помочиться самостоятельно?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "blood", "title": "Владелец замечал кровь?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "frequency", "title": "Как часто животное пытается помочиться?", "type": "text", "placeholder": "Со слов владельца" }
+    ]},
+    { "id": "breathing", "label": "Затруднённое дыхание", "icon": "〰", "questions": [
+      { "id": "onset", "title": "Когда началось изменение дыхания?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "atRest", "title": "Заметно ли это в покое?", "type": "choice", "options": ["Да", "Нет", "Не знаю"] },
+      { "id": "other", "title": "Что именно наблюдает владелец?", "type": "text", "placeholder": "Запишите описание без интерпретации" }
+    ]},
+    { "id": "cough", "label": "Кашель", "icon": "⌁", "questions": [
+      { "id": "onset", "title": "Когда начался кашель?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "frequency", "title": "Как часто он возникает?", "type": "text", "placeholder": "Со слов владельца" },
+      { "id": "other", "title": "Есть ли другие замеченные изменения?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "lethargy", "label": "Вялость", "icon": "◡", "questions": [
+      { "id": "onset", "title": "Когда изменилась активность?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "response", "title": "Как животное реагирует на владельца?", "type": "text", "placeholder": "Запишите наблюдение" },
+      { "id": "other", "title": "Есть ли другие жалобы?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "fever", "label": "Повышенная температура", "icon": "♨", "questions": [
+      { "id": "value", "title": "Измеряли ли температуру? Какое значение?", "type": "text", "placeholder": "Запишите значение или «не измеряли»" },
+      { "id": "when", "title": "Когда измеряли?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "other", "title": "Есть ли другие замеченные изменения?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "trauma", "label": "Травма", "icon": "✳", "questions": [
+      { "id": "event", "title": "Что произошло и когда?", "type": "text", "placeholder": "Запишите со слов владельца" },
+      { "id": "observed", "title": "Какие изменения заметил владелец?", "type": "text", "placeholder": "Запишите наблюдение без диагноза" },
+      { "id": "other", "title": "Есть ли другие обстоятельства?", "type": "text", "placeholder": "Запишите слова владельца" }
+    ]},
+    { "id": "skin", "label": "Кожа и зуд", "icon": "✿", "questions": [
+      { "id": "onset", "title": "Когда появились изменения кожи?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "area", "title": "Какая область затронута?", "type": "text", "placeholder": "Со слов владельца" },
+      { "id": "other", "title": "Что ещё замечает владелец?", "type": "text", "placeholder": "Запишите наблюдение" }
+    ]},
+    { "id": "eyesEars", "label": "Глаза и уши", "icon": "◉", "questions": [
+      { "id": "area", "title": "Что беспокоит: глаза, уши или оба?", "type": "choice", "options": ["Глаза", "Уши", "И то и другое", "Не знаю"] },
+      { "id": "onset", "title": "Когда появились изменения?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "observed", "title": "Что именно заметил владелец?", "type": "text", "placeholder": "Запишите словами владельца" }
+    ]},
+    { "id": "behavior", "label": "Изменения поведения", "icon": "⌂", "questions": [
+      { "id": "onset", "title": "Когда изменилось поведение?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "change", "title": "Что именно изменилось?", "type": "text", "placeholder": "Запишите слова владельца" },
+      { "id": "other", "title": "Есть ли другие жалобы?", "type": "text", "placeholder": "Запишите наблюдение" }
+    ]},
+    { "id": "vaccination", "label": "Вакцинация", "icon": "✚", "questions": [
+      { "id": "request", "title": "Что нужно владельцу?", "type": "choice", "options": ["Записаться на вакцинацию", "Уточнить подготовку", "Вопрос после вакцинации", "Другое"] },
+      { "id": "history", "title": "Известна ли история вакцинации?", "type": "choice", "options": ["Да", "Нет", "Не помню"] },
+      { "id": "other", "title": "Дополнительная информация", "type": "text", "placeholder": "Запишите вопрос владельца" }
+    ]},
+    { "id": "other", "label": "Другая жалоба", "icon": "+", "questions": [
+      { "id": "description", "title": "Опишите обращение словами владельца", "type": "text", "placeholder": "Кратко, без постановки диагноза" },
+      { "id": "onset", "title": "Когда это началось?", "type": "text", "placeholder": "Время или дата" },
+      { "id": "other", "title": "Что ещё важно записать?", "type": "text", "placeholder": "Наблюдения владельца" }
+    ]}
+  ]
+}
