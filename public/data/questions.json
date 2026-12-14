@@ -53,13 +53,37 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
+        },
+        {
+          "id": "intake",
+          "title": "Животное ест и пьёт, но аппетит стал хуже, или совсем отказывается?",
+          "type": "choice",
+          "options": [
+            "Ест и пьёт, но хуже обычного",
+            "Отказывается от еды / воды",
+            "Не знаю"
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie"
+        },
+        {
+          "id": "sugar",
+          "title": "Известен сахар ниже 3,5 вместе с вялостью и отказом от еды?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не знаю"
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "duration",
           "title": "Как давно животное не ест?",
           "type": "text",
-          "placeholder": "Например, со вчерашнего вечера"
+          "placeholder": "Например, со вчерашнего вечера",
+          "source": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie"
         },
         {
           "id": "water",
@@ -69,15 +93,18 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie"
         },
         {
           "id": "other",
           "title": "Есть ли другие замеченные изменения?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/priemnoe-otdelenie"
     },
     {
       "id": "vomiting",
@@ -93,19 +120,33 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
+        },
+        {
+          "id": "acute",
+          "title": "Есть повторная рвота, рвота после воды, слабость или подозрение на яд / инородное тело?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не знаю"
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "onset",
           "title": "Когда началась рвота?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "frequency",
           "title": "Как часто это происходит?",
           "type": "text",
-          "placeholder": "Количество эпизодов или частота"
+          "placeholder": "Количество эпизодов или частота",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "blood",
@@ -115,7 +156,8 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "appetite",
@@ -126,7 +168,8 @@
             "Ест меньше",
             "Не ест",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "water",
@@ -138,15 +181,18 @@
             "Меньше обычного",
             "Не пьёт",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "other",
           "title": "Какие ещё симптомы замечены?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "diarrhea",
@@ -162,7 +208,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "associated",
@@ -172,19 +219,22 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "onset",
           "title": "Когда началось?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "frequency",
           "title": "Как часто бывает стул?",
           "type": "text",
-          "placeholder": "Количество или частота"
+          "placeholder": "Количество или частота",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "blood",
@@ -194,15 +244,18 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "other",
           "title": "Есть ли рвота или другие изменения?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "urination",
@@ -218,7 +271,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "difficulty",
@@ -228,13 +282,26 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
+        },
+        {
+          "id": "associated",
+          "title": "Есть боль, рвота, слабость или быстрое ухудшение?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не знаю"
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "duration",
           "title": "Как давно появились проблемы?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "canUrinate",
@@ -244,7 +311,8 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "blood",
@@ -254,15 +322,18 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "frequency",
           "title": "Как часто животное пытается помочиться?",
           "type": "text",
-          "placeholder": "Со слов владельца"
+          "placeholder": "Со слов владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "breathing",
@@ -273,7 +344,8 @@
           "id": "onset",
           "title": "Когда началось изменение дыхания?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "atRest",
@@ -283,15 +355,18 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "other",
           "title": "Что именно наблюдает владелец?",
           "type": "text",
-          "placeholder": "Запишите описание без интерпретации"
+          "placeholder": "Запишите описание без интерпретации",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
     },
     {
       "id": "cough",
@@ -307,7 +382,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "breathingDanger",
@@ -317,27 +393,32 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "onset",
           "title": "Когда начался кашель?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "frequency",
           "title": "Как часто он возникает?",
           "type": "text",
-          "placeholder": "Со слов владельца"
+          "placeholder": "Со слов владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "other",
           "title": "Есть ли другие замеченные изменения?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "lethargy",
@@ -353,27 +434,32 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "onset",
           "title": "Когда изменилась активность?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "response",
           "title": "Как животное реагирует на владельца?",
           "type": "text",
-          "placeholder": "Запишите наблюдение"
+          "placeholder": "Запишите наблюдение",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "other",
           "title": "Есть ли другие жалобы?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "fever",
@@ -389,7 +475,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "threshold",
@@ -401,27 +488,32 @@
             "В пределах 37–39 °C",
             "Не измеряли / не знаю"
           ],
-          "hint": "В ТРИАЖ клиники более 39 или менее 37 °C — экстренные признаки."
+          "hint": "В ТРИАЖ клиники более 39 или менее 37 °C — экстренные признаки.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "value",
           "title": "Измеряли ли температуру? Какое значение?",
           "type": "text",
-          "placeholder": "Запишите значение или «не измеряли»"
+          "placeholder": "Запишите значение или «не измеряли»",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "when",
           "title": "Когда измеряли?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "other",
           "title": "Есть ли другие замеченные изменения?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/triaz"
     },
     {
       "id": "trauma",
@@ -437,27 +529,32 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "event",
           "title": "Что произошло и когда?",
           "type": "text",
-          "placeholder": "Запишите со слов владельца"
+          "placeholder": "Запишите со слов владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "observed",
           "title": "Какие изменения заметил владелец?",
           "type": "text",
-          "placeholder": "Запишите наблюдение без диагноза"
+          "placeholder": "Запишите наблюдение без диагноза",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         },
         {
           "id": "other",
           "title": "Есть ли другие обстоятельства?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/orit/page/simptomy"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/orit/page/simptomy"
     },
     {
       "id": "skin",
@@ -473,25 +570,29 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "onset",
           "title": "Когда появились изменения кожи?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
         },
         {
           "id": "area",
           "title": "Какая область затронута?",
           "type": "text",
-          "placeholder": "Со слов владельца"
+          "placeholder": "Со слов владельца",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
         },
         {
           "id": "other",
           "title": "Что ещё замечает владелец?",
           "type": "text",
-          "placeholder": "Запишите наблюдение"
+          "placeholder": "Запишите наблюдение",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
         },
         {
           "id": "lesions",
@@ -502,9 +603,11 @@
             "Несколько кучно / россыпью",
             "Нет / только зуд",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/onkolog"
     },
     {
       "id": "eyesEars",
@@ -520,7 +623,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "area",
@@ -531,19 +635,22 @@
             "Уши",
             "И то и другое",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
         },
         {
           "id": "onset",
           "title": "Когда появились изменения?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
         },
         {
           "id": "observed",
           "title": "Что именно заметил владелец?",
           "type": "text",
-          "placeholder": "Запишите словами владельца"
+          "placeholder": "Запишите словами владельца",
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
         },
         {
           "id": "breed",
@@ -554,9 +661,11 @@
               "Глаза",
               "И то и другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/oftalmolog"
     },
     {
       "id": "behavior",
@@ -572,7 +681,8 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "neurological",
@@ -582,27 +692,32 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
         },
         {
           "id": "onset",
           "title": "Когда изменилось поведение?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
         },
         {
           "id": "change",
           "title": "Что именно изменилось?",
           "type": "text",
-          "placeholder": "Запишите слова владельца"
+          "placeholder": "Запишите слова владельца",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
         },
         {
           "id": "other",
           "title": "Есть ли другие жалобы?",
           "type": "text",
-          "placeholder": "Запишите наблюдение"
+          "placeholder": "Запишите наблюдение",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/nevrolog"
     },
     {
       "id": "vaccination",
@@ -618,7 +733,8 @@
             "Уточнить подготовку",
             "Вопрос после вакцинации",
             "Другое"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "reaction",
@@ -627,13 +743,18 @@
           "options": [
             "Отёк, одышка или нарушение дыхания",
             "Многократная рвота, диарея, чрезмерная вялость",
+            "Затяжные несвойственные изменения поведения",
+            "Место укола горячее, болезненное или растёт после 4 недель",
+            "Небольшое уплотнение без боли",
+            "Небольшая вялость / сонливость / однократная рвота в первые 12–24 часа",
             "Другая реакция",
             "Только общий вопрос"
           ],
           "hint": "При отёке, нарушении дыхания и других опасных реакциях — немедленно в ближайшую ветеринарную клинику. Не задерживайте помощь заполнением анкеты.",
           "showWhen": {
             "request": "Вопрос после вакцинации"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii"
         },
         {
           "id": "reactionDetails",
@@ -642,7 +763,8 @@
           "hint": "Запишите время вакцинации, препарат и симптомы. При опасных признаках сначала экстренная помощь.",
           "showWhen": {
             "request": "Вопрос после вакцинации"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/pamiatka-posle-vakcinacii"
         },
         {
           "id": "sex",
@@ -659,7 +781,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "reproductive",
@@ -683,7 +806,8 @@
               "Другое"
             ],
             "sex": "Девочка"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "lastHeat",
@@ -696,8 +820,15 @@
               "Уточнить подготовку",
               "Другое"
             ],
-            "sex": "Девочка"
-          }
+            "sex": "Девочка",
+            "reproductive": [
+              "Течка сейчас",
+              "Течка закончилась",
+              "Ничего из перечисленного",
+              "Не знаю"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "birthDate",
@@ -710,7 +841,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "plannedDate",
@@ -723,7 +855,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "vaccineType",
@@ -742,7 +875,23 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
+        },
+        {
+          "id": "vaccineName",
+          "title": "Как называется вакцина в паспорте или назначении?",
+          "type": "text",
+          "showWhen": {
+            "request": [
+              "Записаться на вакцинацию",
+              "Уточнить подготовку",
+              "Другое"
+            ]
+          },
+          "placeholder": "Например, Мультифел-4, Астерион DHPPi+LR, Дипентовак",
+          "hint": "Название нужно для проверки особого возраста и интервала. Общие 8 недель не заменяют инструкцию конкретного препарата.",
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "stage",
@@ -761,20 +910,22 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "lastDose",
           "title": "Когда и какой вакциной прививали в последний раз?",
           "type": "text",
-          "hint": "Сверьте паспорт: дата, название вакцины, наличие компонента бешенства. Для первой и второй прививки нужен тот же препарат; интервалы зависят от схемы.",
+          "hint": "Обычно вторая прививка через 21–28 дней тем же препаратом. Для Дипентовака и отдельных российских схем есть отличия; сверить название, паспорт и схему в регламенте. Для Мультифела + Рабифела в таблице указан 21 день.",
           "showWhen": {
             "request": [
               "Записаться на вакцинацию",
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "health",
@@ -792,7 +943,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "deworming",
@@ -810,7 +962,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "surgery",
@@ -828,7 +981,8 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "surgeryDate",
@@ -841,7 +995,8 @@
               "Другое"
             ],
             "surgery": "Да"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "mating",
@@ -860,7 +1015,8 @@
               "Другое"
             ],
             "sex": "Девочка"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "matingDate",
@@ -874,7 +1030,8 @@
             ],
             "sex": "Девочка",
             "mating": "Да"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "previousReaction",
@@ -892,7 +1049,27 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
+        },
+        {
+          "id": "venue",
+          "title": "Как владелец хочет выполнить вакцинацию?",
+          "type": "choice",
+          "options": [
+            "Процедурный кабинет",
+            "К лечащему терапевту на Л10",
+            "Не знаю"
+          ],
+          "showWhen": {
+            "request": [
+              "Записаться на вакцинацию",
+              "Уточнить подготовку",
+              "Другое"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/osobennosti-zapisi",
+          "hint": "Обычная вакцинация — процедурный кабинет по живой очереди. Если просят именно лечащего терапевта на Л10, запись разрешена; осмотр сверх вакцинации оплачивается отдельно."
         },
         {
           "id": "passport",
@@ -910,14 +1087,17 @@
               "Уточнить подготовку",
               "Другое"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         },
         {
           "id": "other",
           "title": "Дополнительная информация",
-          "type": "text"
+          "type": "text",
+          "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/terapiia/page/vakcinaciia"
     },
     {
       "id": "other",
@@ -933,27 +1113,32 @@
             "Нет",
             "Не удалось уточнить"
           ],
-          "hint": "Тяжёлое дыхание, потеря сознания, кровотечение, паралич, резкое ухудшение, повторная непрекращающаяся рвота — экстренные признаки по ТРИАЖ."
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
         },
         {
           "id": "description",
           "title": "Опишите обращение словами владельца",
           "type": "text",
-          "placeholder": "Кратко, без постановки диагноза"
+          "placeholder": "Кратко, без постановки диагноза",
+          "source": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka"
         },
         {
           "id": "onset",
           "title": "Когда это началось?",
           "type": "text",
-          "placeholder": "Время или дата"
+          "placeholder": "Время или дата",
+          "source": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka"
         },
         {
           "id": "other",
           "title": "Что ещё важно записать?",
           "type": "text",
-          "placeholder": "Наблюдения владельца"
+          "placeholder": "Наблюдения владельца",
+          "source": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/telefoniia/page/struktura-zvonka"
     },
     {
       "id": "anesthesia",
@@ -969,7 +1154,8 @@
             "Лекарства перед наркозом",
             "Телефонная консультация анестезиолога",
             "Состояние после наркоза"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
         },
         {
           "id": "condition",
@@ -979,7 +1165,26 @@
             "Стабильно, плановая подготовка",
             "Есть ухудшение после наркоза / операции",
             "Не удалось уточнить"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
+        },
+        {
+          "id": "procedure",
+          "title": "К какой процедуре готовят?",
+          "type": "choice",
+          "options": [
+            "КТ",
+            "УЗИ",
+            "Операция / другая процедура",
+            "Не знаю"
+          ],
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/ekzotolog"
         },
         {
           "id": "group",
@@ -992,7 +1197,15 @@
             "Хорёк / норка / соболь / ёж",
             "Енот",
             "Другой вид"
-          ]
+          ],
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом",
+              "Телефонная консультация анестезиолога"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/ekzotolog"
         },
         {
           "id": "ageGroup",
@@ -1003,7 +1216,20 @@
             "От 2 до 6 месяцев",
             "Старше 6 месяцев",
             "Не знаю"
-          ]
+          ],
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом",
+              "Телефонная консультация анестезиолога"
+            ],
+            "group": [
+              "Кошка / собака обычной породы",
+              "Французский / английский бульдог / мопс"
+            ]
+          },
+          "hint": "Категории в регламенте: до 2 месяцев; от 2 до 6 месяцев; старше 6 месяцев. Ровно в 6 месяцев граница сформулирована неоднозначно — не выбирайте режим автоматически.",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
         },
         {
           "id": "lowSugar",
@@ -1014,13 +1240,29 @@
             "Нет",
             "Не знаю"
           ],
-          "hint": "В общем регламенте при низком сахаре голодать нельзя; диету определяет лечащий врач."
+          "hint": "В общем регламенте при низком сахаре голодать нельзя; диету определяет лечащий врач.",
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом",
+              "Телефонная консультация анестезиолога"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "medicines",
           "title": "Какие препараты принимает? Запишите все названия",
           "type": "text",
-          "hint": "Сверьте с памяткой по препаратам перед наркозом. Для средств вне списка предусмотрена консультация анестезиолога."
+          "hint": "Сверьте с памяткой по препаратам перед наркозом. Для средств вне списка предусмотрена консультация анестезиолога.",
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом",
+              "Телефонная консультация анестезиолога"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
         },
         {
           "id": "echo",
@@ -1031,7 +1273,15 @@
             "Есть только часть",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "showWhen": {
+            "reason": [
+              "Подготовка к процедуре",
+              "Лекарства перед наркозом",
+              "Телефонная консультация анестезиолога"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
         },
         {
           "id": "consultation",
@@ -1041,14 +1291,23 @@
             "Да, дежурного",
             "Да, определённого специалиста",
             "Нет"
-          ]
+          ],
+          "showWhen": {
+            "reason": "Телефонная консультация анестезиолога"
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
         },
         {
           "id": "unavailable",
           "title": "Когда владелец недоступен для звонка?",
-          "type": "text"
+          "type": "text",
+          "showWhen": {
+            "reason": "Телефонная консультация анестезиолога"
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/konsultaciia-anesteziologa"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/preparaty-i-golodnaia-dieta-pered-anesteziei"
     },
     {
       "id": "postop",
@@ -1064,13 +1323,15 @@
             "Только вопрос по шву / снятию швов",
             "Нужен плановый контроль",
             "Не удалось уточнить"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
         },
         {
           "id": "surgery",
           "title": "Какая операция и когда была?",
           "type": "text",
-          "hint": "Для послеоперационного осмотра важно, прошло ли меньше 2 недель."
+          "hint": "Для послеоперационного осмотра важно, прошло ли меньше 2 недель.",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
         },
         {
           "id": "type",
@@ -1080,9 +1341,11 @@
             "Осмотреть шов с жалобами",
             "Снять швы после БЦС / уретростомы",
             "Снять швы после сложной операции",
+            "Снять швы после офтальмологической операции",
             "Снять обычные швы без жалоб",
             "Другое"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
         },
         {
           "id": "instructions",
@@ -1092,7 +1355,8 @@
             "Снятие швов в процедурном",
             "Контрольный осмотр и снятие швов",
             "Другое / не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
         },
         {
           "id": "photo",
@@ -1102,15 +1366,29 @@
             "Есть",
             "Нет"
           ],
-          "hint": "Если шов беспокоит: фото на почту, показать дежурному, предпочтительно оперировавшему хирургу."
+          "hint": "Если шов беспокоит: фото на почту, показать дежурному, предпочтительно оперировавшему хирургу.",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/osobennosti-zapisi"
     },
     {
       "id": "castration",
       "label": "Кастрация",
       "icon": "✳",
       "questions": [
+        {
+          "id": "danger",
+          "title": "Как сейчас чувствует себя питомец: есть опасные признаки из списка?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не удалось уточнить"
+          ],
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
+        },
         {
           "id": "sex",
           "title": "Пол пациента",
@@ -1119,7 +1397,8 @@
             "Девочка",
             "Мальчик",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "reproductive",
@@ -1137,7 +1416,8 @@
           ],
           "showWhen": {
             "sex": "Девочка"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "lastHeat",
@@ -1146,7 +1426,8 @@
           "hint": "Для собак после течки — не раньше 2,5–3 месяцев; у кошек после окончания можно сразу.",
           "showWhen": {
             "sex": "Девочка"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "birth",
@@ -1158,7 +1439,8 @@
               "Кормит / есть молоко",
               "После родов, кормление закончено"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "cryptorchid",
@@ -1171,26 +1453,42 @@
           ],
           "showWhen": {
             "sex": "Мальчик"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "age",
           "title": "Какой возраст и вес пациента?",
           "type": "text",
-          "hint": "Крипторхов кастрируют с 8 месяцев через приём хирурга; для брюшного семенника требуется окно УЗИ."
+          "hint": "Крипторхов кастрируют с 8 месяцев через приём хирурга; для брюшного семенника требуется окно УЗИ.",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         },
         {
           "id": "studies",
           "title": "Какие предоперационные исследования есть?",
-          "type": "text"
+          "type": "text",
+          "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/xirurgiia/page/kastraciia"
     },
     {
       "id": "diagnostics",
       "label": "Исследования: УЗИ, КТ, МРТ",
       "icon": "⌕",
       "questions": [
+        {
+          "id": "danger",
+          "title": "Как сейчас чувствует себя питомец: есть опасные признаки из списка?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не удалось уточнить"
+          ],
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
+        },
         {
           "id": "kind",
           "title": "Какое исследование нужно?",
@@ -1204,7 +1502,48 @@
             "Рентген конечности / перелом",
             "КТ",
             "МРТ"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
+        },
+        {
+          "id": "ageGroup",
+          "title": "Возраст для подготовки к исследованию",
+          "type": "choice",
+          "options": [
+            "До 6 месяцев",
+            "6 месяцев и старше",
+            "Не знаю"
+          ],
+          "showWhen": {
+            "kind": [
+              "УЗИ брюшной полости / ЖКТ",
+              "УЗИ мочевой системы",
+              "УЗИ печени",
+              "КТ",
+              "МРТ"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
+        },
+        {
+          "id": "lowSugar",
+          "title": "Известно ли о низком сахаре?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не знаю"
+          ],
+          "showWhen": {
+            "kind": [
+              "УЗИ брюшной полости / ЖКТ",
+              "УЗИ мочевой системы",
+              "УЗИ печени",
+              "КТ",
+              "МРТ"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "referral",
@@ -1214,12 +1553,14 @@
             "Да",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
         },
         {
           "id": "area",
           "title": "Прочитайте точную формулировку зоны из направления",
-          "type": "text"
+          "type": "text",
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
         },
         {
           "id": "sedation",
@@ -1230,7 +1571,18 @@
             "Нет",
             "Не знаю"
           ],
-          "hint": "Для подготовки под наркозом используйте ветку «Наркоз и подготовка»: режим зависит от возраста и породы."
+          "hint": "Для подготовки под наркозом используйте ветку «Наркоз и подготовка»: режим зависит от возраста и породы.",
+          "showWhen": {
+            "kind": [
+              "УЗИ брюшной полости / ЖКТ",
+              "УЗИ мочевой системы",
+              "УЗИ печени",
+              "ЭХО сердца / щитовидной / репродуктивных органов",
+              "Рентген грудной / брюшной полости",
+              "Рентген конечности / перелом"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
         },
         {
           "id": "studies",
@@ -1241,7 +1593,14 @@
             "Есть часть",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "showWhen": {
+            "kind": [
+              "КТ",
+              "МРТ"
+            ]
+          },
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
         },
         {
           "id": "mriArea",
@@ -1255,9 +1614,11 @@
           ],
           "showWhen": {
             "kind": "МРТ"
-          }
+          },
+          "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/mrt"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/vizualnaia-diagnostika/page/osobennosti-zapisi"
     },
     {
       "id": "procedures",
@@ -1265,18 +1626,33 @@
       "icon": "◌",
       "questions": [
         {
+          "id": "danger",
+          "title": "Как сейчас чувствует себя питомец: есть опасные признаки из списка?",
+          "type": "choice",
+          "options": [
+            "Да",
+            "Нет",
+            "Не удалось уточнить"
+          ],
+          "hint": "Проверьте признаки ТРИАЖ: тяжёлое дыхание, непрекращающийся кашель, потеря сознания, кровотечение, бледные / синюшные слизистые, паралич / холодные лапы, судороги, быстрое вздутие живота, длительная / частая рвота, отравление, укус змеи, отёк морды / шеи, открытый перелом, отсутствие мочи, температура выше 39 или ниже 37 °C. При остром признаке — помощь без ожидания анкеты.",
+          "source": "https://notes.duocor.ru/books/orit/page/triaz"
+        },
+        {
           "id": "kind",
           "title": "Какая процедура нужна?",
           "type": "choice",
           "options": [
-            "Вакцинация / чипирование",
+            "Вакцинация",
+            "Чипирование",
             "Взятие крови",
             "Инъекция",
             "Капельница",
             "Снятие швов",
             "Обработка / осмотр раны",
             "Другое"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/terapiia/page/procedury",
+          "hint": "Вакцинация откроет отдельную ветку с возрастом и противопоказаниями. Взятие крови сразу откроет часы работы: живая очередь, без записи."
         },
         {
           "id": "prescription",
@@ -1287,7 +1663,8 @@
             "Сторонней клиники",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
         },
         {
           "id": "branch",
@@ -1298,14 +1675,17 @@
             "Г23",
             "К19",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
         },
         {
           "id": "details",
           "title": "Уточните препарат, манипуляцию и состояние питомца",
-          "type": "text"
+          "type": "text",
+          "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
     },
     {
       "id": "tests",
@@ -1323,13 +1703,15 @@
             "Мазок / соскоб",
             "Гормоны / контроль препарата",
             "Другое"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "name",
           "title": "Что именно указано в назначении?",
           "type": "text",
-          "placeholder": "Название исследования, назначивший врач"
+          "placeholder": "Название исследования, назначивший врач",
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "prescription",
@@ -1340,7 +1722,8 @@
             "Сторонней клиники",
             "Нет",
             "Не знаю"
-          ]
+          ],
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "ageGroup",
@@ -1357,7 +1740,8 @@
               "Кровь",
               "Гормоны / контроль препарата"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "lowSugar",
@@ -1373,15 +1757,18 @@
               "Кровь",
               "Гормоны / контроль препарата"
             ]
-          }
+          },
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         },
         {
           "id": "special",
           "title": "Есть ли в назначении особая подготовка?",
           "type": "text",
-          "hint": "Для гормонов и контроля фенобарбитала следовать индивидуальному назначению; общий режим для крови его не заменяет."
+          "hint": "Для гормонов и контроля фенобарбитала следовать индивидуальному назначению; общий режим для крови его не заменяет.",
+          "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
         }
-      ]
+      ],
+      "source": "https://notes.duocor.ru/books/obshhee/page/podgotovka-k-issledovaniiam"
     }
   ],
   "triage": {
@@ -1407,17 +1794,36 @@
         "value": "Ухудшение после наркоза / операции / выписки"
       },
       {
+        "value": "Непрекращающийся кашель / бледные или синюшные слизистые"
+      },
+      {
+        "value": "Быстро раздувает живот / длительная или частая рвота"
+      },
+      {
+        "value": "Отравление / укус змеи / отёк морды или шеи"
+      },
+      {
+        "value": "Не мочится / не какает более 3 дней"
+      },
+      {
+        "value": "Открытый перелом / холодные отказавшие лапы"
+      },
+      {
+        "value": "Температура выше 39 или ниже 37 °C / сахар ниже 3,5 со слабостью и отказом от еды"
+      },
+      {
         "value": "Ничего из перечисленного не сообщили"
       },
       {
         "value": "Не удалось уточнить"
       }
-    ]
+    ],
+    "source": "https://notes.duocor.ru/books/orit/page/triaz"
   },
   "entry": {
     "id": "flow",
     "title": "По какому поводу звонят?",
-    "prompt": "Выберите направление обращения — дальше будут вопросы по нему.",
+    "prompt": "Выберите направление обращения — дальше появятся нужные вопросы или памятка.",
     "type": "choice",
     "field": "flow",
     "options": [
@@ -1456,14 +1862,46 @@
       "field": "repeatDoctor",
       "title": "К какому врачу обращались?",
       "type": "text",
-      "placeholder": "Специалист или фамилия врача"
+      "placeholder": "Специалист или фамилия врача",
+      "source": "https://notes.duocor.ru/books/obshhee/page/priemy-i-sviaz-s-vracom"
+    },
+    {
+      "id": "repeatSpecialty",
+      "field": "repeatSpecialty",
+      "title": "К какому направлению относится повторный приём?",
+      "type": "choice",
+      "options": [
+        {
+          "value": "Терапия / другое"
+        },
+        {
+          "value": "Дерматология"
+        },
+        {
+          "value": "Онкология"
+        },
+        {
+          "value": "Офтальмология"
+        },
+        {
+          "value": "Неврология"
+        },
+        {
+          "value": "Хирургия / ортопедия"
+        },
+        {
+          "value": "Поведенческая медицина"
+        }
+      ],
+      "source": "https://notes.duocor.ru/books/obshhee/page/priemy-i-sviaz-s-vracom"
     },
     {
       "id": "repeatDate",
       "field": "repeatDate",
       "title": "Когда был предыдущий приём?",
       "type": "text",
-      "placeholder": "Дата последнего приёма"
+      "placeholder": "Дата последнего приёма",
+      "source": "https://notes.duocor.ru/books/obshhee/page/priemy-i-sviaz-s-vracom"
     },
     {
       "id": "repeatReason",
@@ -1484,7 +1922,16 @@
           "value": "Ухудшение состояния"
         }
       ],
-      "hint": "Новый симптом или ухудшение — очный приём. При ухудшении после наркоза / операции используйте срочную ветку."
+      "hint": "Новый симптом или ухудшение — очный приём. При ухудшении после наркоза / операции используйте срочную ветку.",
+      "source": "https://notes.duocor.ru/books/obshhee/page/priemy-i-sviaz-s-vracom"
+    },
+    {
+      "id": "repeatScheduled",
+      "field": "repeatScheduled",
+      "title": "На какой срок контроль назначен в карте?",
+      "type": "text",
+      "placeholder": "Дата или срок из назначения; если не назначен — так и укажите",
+      "source": "https://notes.duocor.ru/books/obshhee/page/priemy-i-sviaz-s-vracom"
     }
   ]
 }

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
+    "test": "node src/callFlow.test.mjs && node src/protocols.test.mjs && node src/vaccination.test.mjs && node src/documentation.test.mjs",
     "build": "vite build"
   },
   "dependencies": {
