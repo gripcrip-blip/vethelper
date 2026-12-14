@@ -6,6 +6,8 @@ export function stepsFor(call, questions) {
   const branch = questions.entry.options.find(option => option.value === a.flow);
   const automatic = Boolean(branch?.complaints?.length);
   const steps = [questions.entry];
+  const result = { id:'result', title:'Сводка звонка', prompt:'Проверьте ответы и дальнейший шаг', type:'result' };
+  if (branch?.directResult) return [...steps, { ...result, title:'Анализы — без записи', prompt:'Сообщите владельцу филиалы, часы работы и порядок очереди.' }];
   // Keep the triage answer editable in drafts saved before the branch selector existed.
   if (a.flow === 'Срочно' || (!a.flow && (a.triage || call.current === 'triage'))) steps.push(questions.triage);
   steps.push({ id:'species', title:'Кто к нам едет?', prompt:'Уточним вид животного', type:'choice', field:'species', options:questions.species });
@@ -34,7 +36,7 @@ export function stepsFor(call, questions) {
       });
     }
   }
-  steps.push({ id:'result', title:'Сводка звонка', prompt:'Проверьте ответы и дальнейший шаг', type:'result' });
+  steps.push(result);
   return steps;
 }
 
@@ -57,5 +59,5 @@ export function answerCall(call, field, value, questions) {
       }
     }
   }
-  return { ...call, answers, updatedAt:new Date().toISOString() };
+  return { ...call, answers, current:questions.entry.options.find(option => option.value === answers.flow)?.directResult ? 'result' : call.current, updatedAt:new Date().toISOString() };
 }

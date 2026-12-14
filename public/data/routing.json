@@ -428,23 +428,13 @@
       "source": "https://notes.duocor.ru/books/uzkie-specialisty/page/vrac-povedenceskoi-mediciny"
     },
     {
-      "id": "tests-blood",
+      "id": "tests-walk-in",
       "when": {
-        "complaint": "tests",
-        "answers": {
-          "detail_tests_material": "Кровь",
-          "detail_tests_prescription": [
-            "Нашей клиники",
-            "Сторонней клиники"
-          ]
-        }
+        "complaint": "tests"
       },
-      "direction": "Взятие крови в процедурном кабинете",
-      "specialist": "Процедурный врач",
-      "visitType": "Взятие крови",
-      "urgency": "По назначению",
-      "reason": "Взятие крови выполняет процедурный кабинет. Сверить название исследования и подготовку с назначением.",
-      "instruction": "Проверить назначение и подготовку, ориентировать по графику процедурного кабинета.",
+      "informational": true,
+      "direction": "Анализы — живая очередь, без записи",
+      "reason": "Для сдачи анализов приходите в процедурный кабинет по живой очереди. Предварительной записи нет. Л10: пн–пт 10:00–20:00, сб–вс 08:00–20:00. Г23: ежедневно 10:00–20:00. В обоих филиалах перерывы 12:00–12:30 и 17:00–17:30.",
       "source": "https://notes.duocor.ru/books/terapiia/page/procedury"
     }
   ],

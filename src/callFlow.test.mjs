@@ -12,14 +12,24 @@ assert.deepEqual(q.entry.options.map(o => o.value), ['Срочно','Плано�
 assert.deepEqual(ids(blank).filter(x => x === 'triage'), []);
 for (const flow of q.entry.options.map(o => o.value)) {
   const call = answerCall(blank, 'flow', flow, q);
-  assert.equal(ids(call)[1], flow === 'Срочно' ? 'triage' : 'species');
+  assert.equal(ids(call)[1], flow === 'Срочно' ? 'triage' : flow === 'Анализы' ? 'result' : 'species');
   assert.equal(ids(call).includes('triage'), flow === 'Срочно');
   if (flow === 'Вакцинация' || flow === 'Анализы') {
     assert.ok(!ids(call).includes('complaints'));
     assert.ok(!ids(call).includes('visitType'));
     const complaint = flow === 'Вакцинация' ? 'vaccination' : 'tests';
     assert.deepEqual(call.answers.complaints, [complaint]);
-    assert.ok(ids(call).some(id => id.startsWith('detail_' + complaint + '_')));
+    if (flow === 'Анализы') {
+      assert.deepEqual(ids(call), ['flow','result']);
+      assert.equal(call.current, 'result');
+      const route = selectRouting(call, routing);
+      assert.equal(route.route.informational, true);
+      assert.match(route.route.reason, /живой очереди/);
+      assert.match(route.route.reason, /Предварительной записи нет/);
+      assert.match(route.route.reason, /Л10: пн–пт 10:00–20:00, сб–вс 08:00–20:00/);
+      assert.match(route.route.reason, /Г23: ежедневно 10:00–20:00/);
+      assert.match(route.route.reason, /12:00–12:30 и 17:00–17:30/);
+    } else assert.ok(ids(call).some(id => id.startsWith('detail_' + complaint + '_')));
     assert.ok(!ids(call).some(id => id.startsWith('detail_' + (complaint === 'tests' ? 'vaccination' : 'tests') + '_')));
   }
   if (flow === 'Повторно') {
